@@ -73,8 +73,8 @@ because the rock-collecting rule appears in two sections.
 
 ### The live version
 
-It uses `gpt-oss-20b` on Cloudflare Workers AI, because of the other models tried it was the only
-one that worked with these prompts. It is weaker than the local model on this task:
+It uses `gpt-oss-20b` on Cloudflare Workers AI, the only one of the models tried
+that answered correctly and fast enough with these prompts. It is weaker than the local model on this task:
 
 | Reasoning | Question set | Answerable | Unanswerable | Unusable replies |
 |---|---|---|---|---|
@@ -82,8 +82,9 @@ one that worked with these prompts. It is weaker than the local model on this ta
 | Low | `held_out` | 5 of 7 | 4 of 4 | 0 |
 
 With the default, the model sometimes repeated its reasoning until it was cut off. Low reasoning
-fixed that. In both remaining failures it answered "not found". After this run, one line was added
-to the prompt because a Spanish question got an English answer.
+fixed that. In both remaining failures it answered "not found". After this run, two
+things changed: a line in the prompt, because a Spanish question got an English answer, and the quote
+check, because it rejected quotes copied with special hyphens.
 
 An answerable question passes when one statement cites the right section and quotes the key fact.
 The score does not check every other statement in the answer.

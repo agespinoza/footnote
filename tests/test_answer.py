@@ -2,7 +2,7 @@ import asyncio
 
 import pytest
 
-from footnote.answer import Answerer, is_quoted
+from footnote.answer import Answerer, find_source, is_quoted
 from footnote.documents import Passage
 
 LEASH = Passage(
@@ -127,3 +127,13 @@ def test_sections_chosen_by_their_heading_come_first():
     for headings, first in [([], LEASH), (["Parks: Hours"], NIGHT), (["Parks: Invented"], LEASH)]:
         model = FakeModel([], words=["leash", "park"], headings=headings)
         assert ask_model(model, "leash?").searched[0] == first
+
+
+def test_special_hyphens_and_spaces_are_undone():
+    lights = Passage(
+        "Drones", "1 CFR 3", "Lights", "https://example.org", "Use anti-collision lights."
+    )
+    copied = "Use anti\u2011collision\u202flights."
+    assert is_quoted(copied, lights)
+    result = find_source({"quote": copied, "text": "Use lights."}, [lights])
+    assert result.quote == "Use anti-collision lights."

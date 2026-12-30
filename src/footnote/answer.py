@@ -120,9 +120,14 @@ class Answer:
         return bool(self.statements)
 
 
+def plain(text: str) -> str:
+    """Undo typography that models add when they copy: special hyphens and spaces."""
+    return re.sub(r"[^\S\n]", " ", re.sub("[\u2010\u2011]", "-", text))
+
+
 def normalize(text: str) -> str:
-    """Ignore differences that do not change the words: spacing, case and curly quotation marks."""
-    text = unicodedata.normalize("NFKC", text).translate(str.maketrans("“”‘’", "\"\"''"))
+    """Ignore differences that do not change the words: typography, spacing and case."""
+    text = unicodedata.normalize("NFKC", plain(text)).translate(str.maketrans("“”‘’", "\"\"''"))
     return " ".join(text.split()).casefold()
 
 
@@ -147,7 +152,7 @@ def find_source(item: object, passages: list[Passage]) -> Statement | None:
         case {"quote": str(quote), "text": str(text)} if text.strip():
             for passage in passages:
                 if is_quoted(quote, passage):
-                    return Statement(text.strip(), quote.strip(), passage)
+                    return Statement(text.strip(), plain(quote).strip(), passage)
     return None
 
 
