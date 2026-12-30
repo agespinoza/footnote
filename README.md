@@ -3,6 +3,8 @@
 Ask a question about public documents and get a short answer in which **every statement quotes its
 source**. If the documents do not answer the question, Footnote says so.
 
+**Live:** [footnote.agespinoza.com](https://footnote.agespinoza.com/)
+
 It covers four U.S. federal rules: airline refunds, lost baggage, small drones and national parks.
 You can ask in English, Spanish, French, Italian, Portuguese, Japanese or Chinese.
 
@@ -26,11 +28,13 @@ If no statement is left, the answer is "not found".
 
 | File | What it does |
 |---|---|
-| `footnote/answer.py` | The four steps above, with the prompts. Start here. |
-| `footnote/search.py` | Keyword search (BM25) |
-| `footnote/documents.py` | Splits the rules into passages |
-| `footnote/model.py` | Calls the language model |
-| `footnote/app.py` | Web server |
+| `src/footnote/answer.py` | The four steps above, with the prompts. Start here. |
+| `src/footnote/search.py` | Keyword search (BM25) |
+| `src/footnote/documents.py` | Splits the rules into passages |
+| `src/footnote/model.py` | Calls the language model |
+| `src/footnote/app.py` | Web server |
+| `src/footnote/limit.py` | Daily limit of questions |
+| `src/worker.py` | Runs the same app on Cloudflare |
 | `web/` | The page, in seven languages, without a framework |
 | `evals/` | Questions with known sources, and the script that scores the answers |
 
@@ -44,7 +48,7 @@ uv run uvicorn --factory footnote.app:create_app
 ```
 
 Open <http://localhost:8000>. To use another service with an OpenAI-compatible chat API, set
-`MODEL_URL`, `MODEL_NAME` and `MODEL_KEY`. The model must support JSON schema replies.
+`MODEL_URL`, `MODEL_NAME`, `MODEL_KEY` and `MODEL_EFFORT` (how long it reasons). The model must support JSON schema replies.
 
 ## Tests and evaluation
 
@@ -67,6 +71,20 @@ The prompts were tuned on `questions`, so `held_out`, written afterwards, is the
 sets are small. One correct source was also added to a question in `questions` after the first run,
 because the rock-collecting rule appears in two sections.
 
+### The live version
+
+It uses `gpt-oss-20b` on Cloudflare Workers AI, because of the other models tried it was the only
+one that worked with these prompts. It is weaker than the local model on this task:
+
+| Reasoning | Question set | Answerable | Unanswerable | Unusable replies |
+|---|---|---|---|---|
+| Default | `held_out` | 3 of 7 | 3 of 4 | 5 |
+| Low | `held_out` | 5 of 7 | 4 of 4 | 0 |
+
+With the default, the model sometimes repeated its reasoning until it was cut off. Low reasoning
+fixed that. In both remaining failures it answered "not found". After this run, one line was added
+to the prompt because a Spanish question got an English answer.
+
 An answerable question passes when one statement cites the right section and quotes the key fact.
 The score does not check every other statement in the answer.
 
@@ -78,6 +96,7 @@ The score does not check every other statement in the answer.
 - **The code finds the source, not the model.** At first the model also gave a passage number, and it
   was sometimes wrong even when the quote was right. Now the quote itself decides the citation.
 - **A quote may skip words only if it shows the gap** with "...", and the pieces must be in order.
+- **The limit does not store addresses.** It counts a salted hash that changes every day.
 - **The page shows the whole passage** with the quote highlighted, so the reader can judge.
 
 ## Known limits
@@ -86,7 +105,18 @@ The score does not check every other statement in the answer.
   leash rule, but the exemption it quoted belongs to a different paragraph.
 - A statement can leave out where a rule applies, for example only inside national parks.
 - Each question needs up to three model calls, so an answer takes several seconds.
-- There is no limit on requests per visitor. Add one before putting this on the internet.
+- The live version has a daily limit: 8 questions per visitor and 40 for everyone.
+
+## Deploy
+
+The live version is a Cloudflare Python Worker. `wrangler.toml` holds its settings.
+
+```sh
+uv run --group cloudflare pywrangler deploy
+npx wrangler secret put SALT      # once: a long random text for the visitor hash
+```
+
+To deploy your own copy, change the address and the key-value namespace in `wrangler.toml`.
 
 ## Documents
 

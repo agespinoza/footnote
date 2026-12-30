@@ -5,13 +5,18 @@ description = "Ask questions about public documents. Every answer quotes its sou
 readme = "README.md"
 license = "GPL-3.0-or-later"
 requires-python = ">=3.12"
-dependencies = ["fastapi", "httpx", "uvicorn"]
+dependencies = ["fastapi", "httpx"]
 
 [dependency-groups]
-dev = ["pytest", "ruff"]
+dev = ["pytest", "ruff", "uvicorn"]
+cloudflare = ["workers-py", "workers-runtime-sdk"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
 
 [tool.pytest.ini_options]
-pythonpath = ["."]
+pythonpath = ["src", "."]
 
 [tool.ruff]
 line-length = 100

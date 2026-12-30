@@ -63,8 +63,8 @@ async function ask(question) {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ question, language }),
     });
-    if (!response.ok) throw new Error(response.status);
-    content = answerContent(question, await response.json());
+    if (response.ok) content = answerContent(question, await response.json());
+    else content = [element("p", { textContent: text(response.status === 429 ? "limit" : "error") })];
   } catch {
     content = [element("p", { textContent: text("error") })];
   }

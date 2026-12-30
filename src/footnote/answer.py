@@ -163,17 +163,17 @@ class Answerer:
         headings = dict.fromkeys(p.title for p in passages)
         self._search_instructions = SEARCH_INSTRUCTIONS.format(headings="\n".join(headings))
 
-    def answer(self, question: str, language: str = "en") -> Answer:
-        passages = self._search(question)
+    async def answer(self, question: str, language: str = "en") -> Answer:
+        passages = await self._search(question)
         if not passages:
             return Answer([], 0, [])
-        proposed = self._propose(question, language, passages)
+        proposed = await self._propose(question, language, passages)
         quoted = [s for item in proposed if (s := find_source(item, passages))]
-        kept = self._review(question, list(dict.fromkeys(quoted))) if quoted else []
+        kept = await self._review(question, list(dict.fromkeys(quoted))) if quoted else []
         return Answer(kept, len(proposed) - len(kept), passages)
 
-    def _search(self, question: str) -> list[Passage]:
-        reply = self._model.ask(self._search_instructions, question, SEARCH_SCHEMA)
+    async def _search(self, question: str) -> list[Passage]:
+        reply = await self._model.ask(self._search_instructions, question, SEARCH_SCHEMA)
         headings = as_list(reply.get("headings"))
         words = " ".join(str(word) for word in as_list(reply.get("words")))
         ranked = self._index.search(f"{question} {words}", len(self._passages))
@@ -182,23 +182,24 @@ class Answerer:
         others = [p for p in matches if p not in likely]
         return (likely + others)[:PASSAGES_PER_QUESTION]
 
-    def _propose(self, question: str, language: str, passages: list[Passage]) -> list:
+    async def _propose(self, question: str, language: str, passages: list[Passage]) -> list:
         texts = "\n\n".join(f"[{p.citation}] {p.heading}\n{p.text}" for p in passages)
-        reply = self._model.ask(
+        reply = await self._model.ask(
             ANSWER_INSTRUCTIONS.format(language=LANGUAGES[language]),
-            f"Passages:\n\n{texts}\n\nQuestion: {question}",
+            f"Passages:\n\n{texts}\n\nQuestion: {question}\n\n"
+            f"Write the statements in {LANGUAGES[language]} and copy the quotes in English.",
             ANSWER_SCHEMA,
         )
         return as_list(reply.get("statements"))
 
-    def _review(self, question: str, statements: list[Statement]) -> list[Statement]:
+    async def _review(self, question: str, statements: list[Statement]) -> list[Statement]:
         listed = "\n\n".join(
             f"{number}. Statement: {s.text}\n"
             f"   Section: {s.passage.heading}. It opens: {s.passage.text[:OPENING_CHARS]}\n"
             f"   Quote: {s.quote}"
             for number, s in enumerate(statements, start=1)
         )
-        reply = self._model.ask(
+        reply = await self._model.ask(
             REVIEW_INSTRUCTIONS, f"Question: {question}\n\n{listed}", REVIEW_SCHEMA
         )
         passed = as_list(reply.get("passed"))

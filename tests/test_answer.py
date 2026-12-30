@@ -1,3 +1,5 @@
+import asyncio
+
 import pytest
 
 from footnote.answer import Answerer, is_quoted
@@ -24,7 +26,7 @@ class FakeModel:
         ]
         self.messages = []
 
-    def ask(self, instructions, message, schema):
+    async def ask(self, instructions, message, schema):
         self.messages.append((instructions, message))
         return self.replies[len(self.messages) - 1]
 
@@ -33,9 +35,13 @@ def statement(quote, text="Use a leash."):
     return {"quote": quote, "text": text}
 
 
+def ask_model(model, question, language="en"):
+    return asyncio.run(Answerer([LEASH, NIGHT], model).answer(question, language))
+
+
 def answer(*statements, passed=(1, 2, 3)):
     model = FakeModel(list(statements), passed=passed)
-    return Answerer([LEASH, NIGHT], model).answer("Do pets need a leash?")
+    return ask_model(model, "Do pets need a leash?")
 
 
 def test_a_statement_with_a_real_quote_is_kept():
@@ -86,13 +92,13 @@ def test_no_statements_means_not_found():
 
 def test_the_model_is_not_asked_to_answer_when_no_passage_matches():
     model = FakeModel([], words=["submarine"])
-    assert not Answerer([LEASH], model).answer("submarine?").found
+    assert not ask_model(model, "submarine?").found
     assert len(model.messages) == 1
 
 
 def test_a_question_in_another_language_uses_the_translated_search_words():
     model = FakeModel([statement("must be on a leash of six feet")])
-    assert Answerer([LEASH, NIGHT], model).answer("¿Mi perro necesita correa?", "es").found
+    assert ask_model(model, "¿Mi perro necesita correa?", "es").found
     assert "in Spanish" in model.messages[1][0]
 
 
@@ -120,4 +126,4 @@ def test_an_empty_quote_proves_nothing(empty):
 def test_sections_chosen_by_their_heading_come_first():
     for headings, first in [([], LEASH), (["Parks: Hours"], NIGHT), (["Parks: Invented"], LEASH)]:
         model = FakeModel([], words=["leash", "park"], headings=headings)
-        assert Answerer([LEASH, NIGHT], model).answer("leash?").searched[0] == first
+        assert ask_model(model, "leash?").searched[0] == first

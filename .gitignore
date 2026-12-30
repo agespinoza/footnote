@@ -4,3 +4,9 @@ __pycache__/
 .ruff_cache/
 .DS_Store
 .env
+python_modules/
+.venv-workers/
+.wrangler/
+node_modules/
+pylock.toml
+.dev.vars

@@ -1,0 +1,36 @@
+# The live version at footnote.agespinoza.com. See "Deploy" in README.md.
+name = "footnote"
+main = "src/worker.py"
+compatibility_date = "2026-11-01"
+compatibility_flags = ["python_workers"]
+workers_dev = false
+
+# Cloudflare serves the page by itself. Only the API runs Python.
+[assets]
+directory = "web"
+run_worker_first = ["/api/*"]
+
+[[rules]]
+type = "Data"
+globs = ["**/*.json"]
+fallthrough = true
+
+[ai]
+binding = "AI"
+
+# Number of questions per day. The visitor's address is stored only as a salted hash.
+[[kv_namespaces]]
+binding = "LIMITS"
+id = "c61b1bf6188a486fbfc328f5be66b944"
+
+[vars]
+MODEL_NAME = "@cf/openai/gpt-oss-20b"
+PER_VISITOR = "8"
+PER_SITE = "40"
+
+[observability]
+enabled = true
+
+[[routes]]
+pattern = "footnote.agespinoza.com"
+custom_domain = true

@@ -5,15 +5,16 @@ import logging
 from pathlib import Path
 from typing import Annotated, Literal
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, StringConstraints
 
 from footnote.answer import Answerer
 from footnote.documents import DATA_FILE, load_passages
+from footnote.limit import DailyLimit
 from footnote.model import ChatModel, Model, ModelError
 
-WEB = Path(__file__).parent.parent / "web"
+WEB = Path(__file__).parents[2] / "web"
 log = logging.getLogger("footnote")
 
 
@@ -22,7 +23,8 @@ class Question(BaseModel):
     language: Literal["en", "es", "fr", "it", "pt", "ja", "zh"] = "en"
 
 
-def create_app(model: Model | None = None) -> FastAPI:
+def create_app(model: Model | None = None, limit: DailyLimit | None = None) -> FastAPI:
+    """Without arguments: the local version, with the model from the environment and no limit."""
     app = FastAPI(title="Footnote")
     answerer = Answerer(load_passages(), model or ChatModel.from_environment())
     documents = [
@@ -31,13 +33,15 @@ def create_app(model: Model | None = None) -> FastAPI:
     ]
 
     @app.get("/api/documents")
-    def list_documents() -> list[dict]:
+    async def list_documents() -> list[dict]:
         return documents
 
     @app.post("/api/ask")
-    def ask(body: Question) -> dict:
+    async def ask(body: Question, request: Request) -> dict:
+        if limit and not await limit.allow(request.headers.get("cf-connecting-ip", "")):
+            raise HTTPException(429, "The daily limit of questions has been reached.")
         try:
-            answer = answerer.answer(body.question, body.language)
+            answer = await answerer.answer(body.question, body.language)
         except ModelError as error:
             log.warning("model error: %s", error)
             raise HTTPException(503, "The language model is not available.") from error
@@ -57,5 +61,6 @@ def create_app(model: Model | None = None) -> FastAPI:
             ],
         }
 
-    app.mount("/", StaticFiles(directory=WEB, html=True))
+    if WEB.is_dir():  # on Cloudflare the page is served without going through Python
+        app.mount("/", StaticFiles(directory=WEB, html=True))
     return app

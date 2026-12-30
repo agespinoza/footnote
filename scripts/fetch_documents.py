@@ -1,4 +1,4 @@
-"""Download the four rules from the eCFR and save them as data/documents.json.
+"""Download the four rules from the eCFR and save them as src/footnote/documents.json.
 
 The eCFR is the U.S. government's public edition of the Code of Federal Regulations.
 Run it again to refresh the text:  uv run python scripts/fetch_documents.py
@@ -11,7 +11,7 @@ from pathlib import Path
 import httpx
 
 API = "https://www.ecfr.gov/api/versioner/v1"
-OUTPUT = Path(__file__).parent.parent / "data" / "documents.json"
+OUTPUT = Path(__file__).parents[1] / "src" / "footnote" / "documents.json"
 RULES = [
     ("Airline refunds", 14, 260),
     ("Lost or damaged baggage", 14, 254),

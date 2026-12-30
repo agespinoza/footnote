@@ -2,11 +2,13 @@ import pytest
 from fastapi.testclient import TestClient
 
 from footnote.app import create_app
+from footnote.limit import DailyLimit
 from footnote.model import ModelError
+from tests.test_limit import MemoryStore
 
 
 class LeashModel:
-    def ask(self, instructions, message, schema):
+    async def ask(self, instructions, message, schema):
         if "words" in schema["properties"]:
             return {"words": ["pets", "leash", "six", "feet", "crate", "cage"]}
         if "passed" in schema["properties"]:
@@ -16,7 +18,7 @@ class LeashModel:
 
 
 class BrokenModel:
-    def ask(self, instructions, message, schema):
+    async def ask(self, instructions, message, schema):
         raise ModelError("secret internal detail")
 
 
@@ -46,3 +48,9 @@ def test_page_and_documents_are_served():
     client = TestClient(create_app(BrokenModel()))
     assert "Footnote" in client.get("/").text
     assert len(client.get("/api/documents").json()) == 4
+
+
+def test_a_visitor_over_the_limit_is_told_so():
+    client = TestClient(create_app(LeashModel(), DailyLimit(MemoryStore(), "salt", 1, 100)))
+    assert client.post("/api/ask", json={"question": "Leash?"}).status_code == 200
+    assert client.post("/api/ask", json={"question": "Leash?"}).status_code == 429

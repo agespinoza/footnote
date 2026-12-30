@@ -12,10 +12,10 @@ key fact. An unanswerable question passes when nothing is answered.
 """
 
 import argparse
+import asyncio
 import json
 import re
 import time
-from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from footnote.answer import Answer, Answerer
@@ -34,7 +34,7 @@ def is_correct(case: dict, answer: Answer) -> bool:
     )
 
 
-def main() -> None:
+async def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--set", choices=["questions", "held_out"], default="questions")
     parser.add_argument("--show", action="store_true", help="print every answer")
@@ -46,15 +46,17 @@ def main() -> None:
     cases = [case for case in cases if options.only.casefold() in case["question"].casefold()]
     answerer = Answerer(load_passages(), ChatModel.from_environment())
 
-    def ask(case: dict) -> Answer | ModelError:
-        try:
-            return answerer.answer(case["question"], case["language"])
-        except ModelError as error:
-            return error
+    turns = asyncio.Semaphore(options.workers)
+
+    async def ask(case: dict) -> Answer | ModelError:
+        async with turns:
+            try:
+                return await answerer.answer(case["question"], case["language"])
+            except ModelError as error:
+                return error
 
     started = time.monotonic()
-    with ThreadPoolExecutor(options.workers) as pool:
-        answers = list(pool.map(ask, cases))
+    answers = await asyncio.gather(*map(ask, cases))
 
     totals = {"answerable": [], "unanswerable": [], "right passage found": []}
     rejected = 0
@@ -82,4 +84,4 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    asyncio.run(main())

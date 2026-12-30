@@ -4,7 +4,7 @@ import json
 from dataclasses import dataclass
 from pathlib import Path
 
-DATA_FILE = Path(__file__).parent.parent / "data" / "documents.json"
+DATA_FILE = Path(__file__).parent / "documents.json"
 MAX_PASSAGE_CHARS = 1600  # most sections fit whole, so lists keep their opening line
 
 
