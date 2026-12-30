@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Footnote</title>
+  <meta name="description" content="Ask about U.S. travel and park rules. Every answer quotes its source.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="./"><img src="logo.svg" alt="" width="40" height="40"><strong>Footnote</strong></a>
+    <a class="portfolio" href="https://agespinoza.com/" data-text="portfolio"></a>
+    <select id="language" data-label="language"></select>
+  </header>
+
+  <main>
+    <h1 data-text="title"></h1>
+    <p class="intro" data-text="intro"></p>
+
+    <form id="form">
+      <label for="question" data-text="label"></label>
+      <div class="row">
+        <input id="question" name="question" minlength="3" maxlength="300" required autocomplete="off">
+        <button id="ask" data-text="ask"></button>
+      </div>
+    </form>
+    <h2 class="small" data-text="tryOne"></h2>
+    <ul id="examples"></ul>
+
+    <section id="result" aria-live="polite"></section>
+
+    <h2 data-text="documents"></h2>
+    <ul id="documents"></ul>
+    <p class="note" data-text="note"></p>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

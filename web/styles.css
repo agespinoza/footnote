@@ -1,0 +1,55 @@
+:root {
+  color-scheme: light dark;
+  --text: light-dark(#111, #ededed);
+  --muted: light-dark(#555, #a8a8a8);
+  --page: light-dark(#fff, #0a0a0a);
+  --panel: light-dark(#f4f6fb, #15171d);
+  --line: light-dark(#d5d9e3, #333845);
+  --blue: light-dark(#1d4ed8, #8fabff);
+  --on-blue: light-dark(#fff, #0a0a0a);
+  --mark: light-dark(#dbe5ff, #243a78);
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--text); font: 17px/1.6 Geist, system-ui, sans-serif; }
+a { color: var(--blue); }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+
+header { display: flex; align-items: center; gap: 16px; padding: 10px 20px; background: #0a0a0a; border-bottom: 3px solid #1d4ed8; }
+header a { color: #fff; text-decoration: none; }
+header a:hover { text-decoration: underline; }
+.brand { display: flex; align-items: center; gap: 10px; font-size: 20px; }
+.portfolio { margin-right: auto; padding-left: 16px; border-left: 1px solid #555; font-size: 14px; white-space: nowrap; }
+select { padding: 7px; border: 1px solid #666; border-radius: 6px; background: #1b1b1b; color: #fff; font: inherit; font-size: 14px; }
+
+main { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+h1 { margin: 0; font-size: clamp(30px, 6vw, 44px); line-height: 1.15; letter-spacing: -.02em; text-wrap: balance; }
+h2 { margin: 44px 0 10px; font-size: 20px; }
+h2.small { margin: 20px 0 8px; color: var(--muted); font-size: 15px; font-weight: 500; }
+.intro { margin: 14px 0 30px; color: var(--muted); }
+label { display: block; margin-bottom: 6px; font-weight: 600; }
+.row { display: flex; gap: 8px; }
+input { flex: 1; min-width: 0; padding: 12px; border: 1px solid var(--muted); border-radius: 8px; background: var(--page); color: inherit; font: inherit; }
+button { font: inherit; cursor: pointer; }
+#ask { padding: 12px 22px; border: 0; border-radius: 8px; background: var(--blue); color: var(--on-blue); font-weight: 600; }
+button:disabled { opacity: .55; cursor: wait; }
+
+#examples { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+#examples button { padding: 7px 13px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: inherit; font-size: 15px; text-align: start; }
+#examples button:hover { border-color: var(--blue); }
+
+#result:not(:empty) { margin-top: 32px; padding: 22px; border-radius: 10px; background: var(--panel); }
+#result h2 { margin: 0 0 12px; }
+#result p { margin: 0 0 10px; }
+#result ol { margin: 0; padding-left: 26px; }
+#result li + li { margin-top: 24px; }
+#result li::marker { color: var(--blue); font-weight: 700; }
+blockquote { margin: 8px 0; padding-left: 14px; border-left: 3px solid var(--blue); color: var(--muted); font-size: 16px; }
+.source { font-size: 15px; }
+details { margin-top: 6px; font-size: 15px; }
+summary { color: var(--blue); cursor: pointer; }
+.passage { margin-top: 8px; white-space: pre-line; }
+mark { background: var(--mark); color: inherit; }
+
+#documents { margin: 0; padding-left: 20px; }
+.note { margin-top: 28px; color: var(--muted); font-size: 15px; }
+@media (max-width: 480px) { .row { flex-direction: column; } header { padding: 10px 14px; gap: 10px; flex-wrap: wrap; } .portfolio { padding-left: 10px; } }
