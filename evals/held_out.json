@@ -1,0 +1,13 @@
+[
+ {"question": "Do I have to report a drone crash that seriously hurt someone?", "language": "en", "sections": ["14 CFR 107.9"], "quote": "10 calendar days|serious injury"},
+ {"question": "¿Puedo poner música muy fuerte en un parque nacional?", "language": "es", "sections": ["36 CFR 2.12"], "quote": "60 decibels|noise|audio device"},
+ {"question": "À quelle distance des nuages un drone doit-il rester ?", "language": "fr", "sections": ["14 CFR 107.51"], "quote": "500 feet|2,000 feet"},
+ {"question": "La compagnia aerea deve avvisarmi se cancella il volo?", "language": "it", "sections": ["14 CFR 260.9"], "quote": "notify"},
+ {"question": "Posso deixar meu cachorro amarrado sozinho no parque nacional?", "language": "pt", "sections": ["36 CFR 2.15"], "quote": "unattended"},
+ {"question": "国立公園で銃を所持できますか？", "language": "ja", "sections": ["36 CFR 2.4"], "quote": "firearm|weapon"},
+ {"question": "无人机驾驶员多久需要重新培训一次？", "language": "zh", "sections": ["14 CFR 107.65"], "quote": "24 calendar months"},
+ {"question": "Can I pack a lithium battery in my suitcase?", "language": "en", "sections": []},
+ {"question": "How long is a Texas fishing licence valid?", "language": "en", "sections": []},
+ {"question": "¿Necesito visa para visitar Estados Unidos?", "language": "es", "sections": []},
+ {"question": "从纽约到洛杉矶的机票多少钱？", "language": "zh", "sections": []}
+]
