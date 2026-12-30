@@ -1,0 +1,20 @@
+[project]
+name = "footnote"
+version = "0.1.0"
+description = "Ask questions about public documents. Every answer quotes its source, or says it found nothing."
+readme = "README.md"
+license = "GPL-3.0-or-later"
+requires-python = ">=3.12"
+dependencies = ["fastapi", "httpx", "uvicorn"]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

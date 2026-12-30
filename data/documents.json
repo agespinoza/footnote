@@ -1,0 +1,1670 @@
+{
+ "documents": [
+  {
+   "name": "Airline refunds",
+   "citation": "14 CFR Part 260",
+   "url": "https://www.ecfr.gov/current/title-14/part-260",
+   "as_of": "2026-12-28",
+   "sections": [
+    {
+     "citation": "14 CFR 260.1",
+     "heading": "Purpose",
+     "url": "https://www.ecfr.gov/current/title-14/section-260.1",
+     "paragraphs": [
+      "The purpose of this part is to ensure that carriers promptly refund consumers for:",
+      "(a) Fees for ancillary services related to air travel that consumers paid for but were not provided;",
+      "(b) Fees to transport checked bags that are lost or significantly delayed; and",
+      "(c) Airfare including nonrefundable airfare for a flight that is cancelled or significantly changed where the consumer does not accept the significantly changed flight or rebooking on an alternative flight, or accept any voucher, credit, or other compensation offered by the carrier."
+     ]
+    },
+    {
+     "citation": "14 CFR 260.2",
+     "heading": "Definitions",
+     "url": "https://www.ecfr.gov/current/title-14/section-260.2",
+     "paragraphs": [
+      "As used in this part:",
+      "Air carrier means a citizen of the United States undertaking by any means, directly or indirectly, to provide air transportation.",
+      "Ancillary service means any optional service related to air travel that a covered carrier provides for a fee, beyond passenger air transportation. Such services may include, but are not limited to, transport of checked or carry-on baggage, advance seat selection, access to in-flight entertainment programs or Wi-Fi, in-flight beverages, snacks, meals, pillows and blankets, seat upgrades, and lounge access.",
+      "Automatic refund means issuing a refund to a consumer without waiting to receive an explicit refund request, when the consumer's right to a refund is undisputed because the contracted service was not provided and either the consumer rejected the alternative offered or no alternative was offered.",
+      "Break in journey means any deliberate interruption by a passenger of a journey between a point in the United States and a point in a foreign country where there is a stopover at a foreign point scheduled to exceed 24 hours. If the stopover is 24 hours or less, whether it is a break in journey depends on various factors such as whether the segment between two foreign points and the segment between a foreign point and the United States were purchased in a single transaction and as a single ticket/itinerary, whether the segment between two foreign points is operated or marketed by a carrier that has no codeshare or interline agreement with the carrier operating or marketing the segment to or from the United States, and whether the stopover at a foreign point involves the passenger picking up checked baggage, leaving the airport, and continuing the next segment after a substantial amount of time.",
+      "Business days means Monday through Friday, excluding Federal holidays in the United States.",
+      "Cancelled flight or flight cancellation means a covered flight with a specific flight number scheduled to be operated between a specific origin-destination city pair that was published in the carrier's Computer Reservation System at the time of the ticket sale but not operated by the carrier.",
+      "Cash equivalent means a form of payment that can be used like cash, including but not limited to a check, a prepaid card, funds transferred to a consumer's bank account, funds provided through digital payment methods (e.g., PayPal, Venmo), or a gift card that is widely accepted in commerce. It is not cash equivalent if consumers bear the burden for transaction, maintenance, or usage fees related to the payment.",
+      "Checked bag means a bag, special item (e.g., musical instrument or a pet), or sports equipment (e.g., golf clubs) that was provided to a covered carrier by or on behalf of a passenger for transportation in the cargo compartment of a scheduled passenger flight. A checked bag includes a gate-checked bag and a valet bag.",
+      "Class of service means seating in the same cabin class such as First, Business, Premium Economy, or Economy class, which is defined based on seat location in the aircraft and seat characteristics such as width, seat recline angles, or pitch (including the amount of legroom).",
+      "Covered carrier means an air carrier or a foreign air carrier operating to, from, or within the United States, conducting scheduled passenger service.",
+      "Covered flight means a scheduled flight operated or marketed by a covered carrier to, from, or within the United States, including itineraries with brief and incidental stopover(s) at a foreign point without a break in journey.",
+      "Foreign air carrier means a person, not a citizen of the United States, undertaking by any means, directly or indirectly, to provide foreign air transportation.",
+      "Individual with a disability has the same meaning as defined in 14 CFR 382.3.",
+      "Merchant of record means the entity (carrier or ticket agent) responsible for processing payments by consumers for airfare or ancillary services or products (including the transport of checked bags), as shown in the consumer's financial charge statements, such as debit or credit card charge statements.",
+      "Prompt refund means refunds made within 7 business days after the earliest date the refund was requested as set forth in § 260.6(a)(2) as required by 14 CFR 374.3 for credit card purchases and within 20 calendar days after the earliest date the refund was requested as set forth in § 260.6(a)(2) for cash, check, debit card, or other forms of purchases.",
+      "Significantly delayed or changed flight means a covered flight itinerary with a delay or change made by a covered carrier where, as the result of the delay or change:",
+      "(1) The consumer is scheduled to depart from the origination airport three hours or more for domestic itineraries and six hours or more for international itineraries earlier than the original scheduled departure time;",
+      "(2) The consumer is scheduled to arrive at the destination airport three or more hours for domestic itineraries or six or more hours for international itineraries after the original scheduled arrival time;",
+      "(3) The consumer is scheduled to depart from a different origination airport or arrive at a different destination airport;",
+      "(4) The consumer is scheduled to travel on an itinerary with more connection points than that of the original itinerary;",
+      "(5) The consumer is downgraded to a lower class of service;",
+      "(6) The consumer who is an individual with a disability is scheduled to travel through one or more connecting airports different from the original itinerary; or",
+      "(7) The consumer who is an individual with a disability is scheduled to travel on substitute aircraft on which one or more accessibility features needed by the customer are unavailable.",
+      "Significantly delayed checked bag means a checked bag not delivered to or picked up by the consumer or another person authorized to act on behalf of the consumer within 12 hours of the last flight segment's arrival for domestic itineraries, within 15 hours of the last flight segment's arrival for international itineraries with a non-stop flight segment between the United States and a foreign point that is 12 hours or less in duration, and within 30 hours of the last flight segment's arrival for international itineraries with a non-stop flight segment between the United States and a foreign point that is more than 12 hours in duration. The 15-hour and 30-hour standards apply to domestic segments of international itineraries."
+     ]
+    },
+    {
+     "citation": "14 CFR 260.3",
+     "heading": "Applicability",
+     "url": "https://www.ecfr.gov/current/title-14/section-260.3",
+     "paragraphs": [
+      "This part applies to: covered carriers that are the merchants of record; covered carriers that operate the flight or, for multiple-carrier itineraries, covered carriers that operate the last segment of a flight where a ticket agent is the merchant of record for a checked bag fee; and covered carriers that fail to provide an ancillary service (other than checked bag service) for which the consumer paid where a ticket agent is the merchant of record for an ancillary service fee other than checked bag fee."
+     ]
+    },
+    {
+     "citation": "14 CFR 260.4",
+     "heading": "Refunding fees for ancillary services that consumers paid for but that were not provided",
+     "url": "https://www.ecfr.gov/current/title-14/section-260.4",
+     "paragraphs": [
+      "(a) A covered carrier that is the merchant of record shall provide a prompt and automatic refund to a consumer for any fees it collected from the consumer for ancillary services if the service was not provided through no fault of the consumer (e.g., prepaid ancillary service not utilized by the consumer because of flight cancellation, significant change, or oversale situation; service not provided because of aircraft substitution, equipment malfunction, etc.). If a ticket agent is the merchant of record for a checked bag fee and the checked bag service was not provided (or was significantly delayed) through no fault of the consumer, the carrier that operated the flight, or for multiple-carrier itineraries, the carrier that operated the last segment of the consumer's itinerary is responsible for providing a prompt and automatic refund of the checked bag fee, consistent with § 260.5. If a ticket agent is the merchant of record for fees for all other ancillary services, the carrier that operated the flight and failed to provide the service through no fault of the consumer is responsible for providing a prompt and automatic refund.",
+      "(b) In situations where the ancillary service the consumer paid for (other than the service of transporting a checked bag) is not available for all the passengers who paid for that service (e.g., Wi-Fi not available for all passengers on a flight, lounge access not available for all passengers on a certain date), a carrier's obligation under paragraph (a) of this section to provide a prompt and automatic refund begins when the information about the unavailability of the service is known by the carrier that failed to provide the service, and, if applicable, relayed as provided in paragraph (d) of this section to the carrier responsible for providing a prompt refund as specified in paragraph (a) of this section.",
+      "(c) In situations where the ancillary service the consumer paid for (other than the service of transporting a checked bag) is not available to an individual or several individuals, rather than to all the passengers who paid for that service, a carrier's obligation under paragraph (a) of this section to provide a prompt and automatic refund begins when the consumer affected by the service failure notifies the operating carrier that failed to provide the ancillary service about the unavailability of the service and that information has been confirmed and, if applicable, relayed as provided in paragraph (d) of this section to the carrier responsible for providing a prompt refund as specified in paragraph (a) of this section. Notification of the unavailability of the ancillary service by a consumer is considered a request for a refund.",
+      "(d) In situations where a carrier is the merchant of record for a fee for an ancillary service and the carrier that operates the flight where the ancillary service was not provided are different entities, the operating carrier that failed to provide the ancillary service must timely notify the carrier that is the merchant of record about the unavailability of the ancillary service. Notification by the operating carrier as set forth in this paragraph is necessary for the obligation to provide a prompt refund of ancillary service fees in paragraphs (b) and (c) of this section to apply. The obligation set forth in this paragraph for the operating carrier to timely notify the carrier that is the merchant of record does not apply when the failure to provide service relates to transporting checked bags. Timely notification requirements pertaining to refunds for fees charged to transport checked bags are set forth in § 260.5(c)."
+     ]
+    },
+    {
+     "citation": "14 CFR 260.5",
+     "heading": "Refunding fees for significantly delayed or lost bags",
+     "url": "https://www.ecfr.gov/current/title-14/section-260.5",
+     "paragraphs": [
+      "A covered carrier that is the merchant of record or, if a ticket agent is the merchant of record, the covered carrier that operated the flight or the last flight segment in a multiple-carrier itinerary, must provide a prompt refund to a consumer of any fee charged for transporting a lost bag or a significantly delayed checked bag, as defined in § 260.2 of this part and determined according to paragraph (a) of this section, subject to the conditions in paragraphs (b) and (c) of this section.",
+      "(a) Determining the length of delay for the bag. For the purpose of determining whether a checked bag is significantly delayed as defined in § 260.2, the length of delay is calculated from the time the passenger is given the opportunity to deplane from a flight at the passenger's final destination airport (the beginning of the delay) to the time that the carrier has delivered the bag to a location agreed upon by the passenger and carrier (e.g., passenger's home or hotel) or the time that the bag has been picked up by the passenger or another person acting on behalf of the passenger at the passenger's final destination airport (the end of the delay).",
+      "(b) Notification by passenger about lost or significantly delayed bag. A covered carrier does not have an obligation to provide a refund of the fee for a lost or significantly delayed checked bag unless a passenger files a Mishandled Baggage Report (MBR) for the lost or delayed bag with the carrier that operated the flight, or for multiple-carrier itineraries, the carrier that operated the last segment of the consumer's itinerary.",
+      "(c) Notification by carrier that received an MBR about lost or significantly delayed checked bag. Except when the carrier responsible for providing a prompt refund for a baggage fee as specified in this section is the same carrier that received the MBR, a covered carrier that received the MBR must timely notify the carrier responsible for providing a prompt refund that the bag has been lost or significantly delayed when this is the case. A covered carrier's obligation to provide a prompt refund of a baggage fee for a lost bag or a significantly delayed checked bag as defined in § 260.2 is conditioned upon the carrier that received the MBR notifying the carrier responsible for providing a prompt refund that the bag has been lost or significantly delayed.",
+      "(d) Automatic refunds. An automatic refund of a bag fee is due when a checked bag is significantly delayed as determined according to paragraph (a) of this section, the passenger has filed an MBR as provided in paragraph (b) of this section, and, if applicable, notification has been provided by the carrier that received the MBR as set forth in paragraph (c) of this section.",
+      "(e) Amount of the refund. The amount of the refund issued to a consumer must be a value equal to or greater than the fee that the consumer paid to transport his/her checked bag.",
+      "(1) For carriers that adopt an escalated baggage fee scale for multiple bags checked by one passenger, the amount of baggage fee refund issued to the passenger can be determined based on the unique identifier assigned to the significantly delayed or lost bag that correlates to the baggage fee charged for that bag at the time of checking. If there is no such unique identifier assigned, carriers must refund the highest per bag fee or fees charged for the multiple bags.",
+      "(2) For a carrier that offers a baggage fee subscription program where consumers can pay a subscription fee that covers fees for checked bags for a specified period, the carrier must refund the lowest amount of the baggage fee the carrier charges another passenger of similar frequent flyer status and in the same class of service without the subscription when a passenger subscribing to the program has a significantly delayed or lost bag.",
+      "(f) Exemptions from the refund obligation. A covered carrier is exempted from the obligation to refund the fee for a significantly delayed bag in situations where the delay resulted from:",
+      "(1) A passenger's failure to pick up and recheck a bag at the first international entry point into the United States as required by U.S. Customs and Border Protection;",
+      "(2) A passenger's failure to pick up a checked bag that arrived on time at the passenger's ticketed final destination due to the fault of the passenger if documented by the carrier (e.g., passenger ended the travel before reaching the final destination on the itinerary—“hidden city” itinerary, or the passenger failed to pick up the bag before taking a flight on a separate itinerary); and",
+      "(3) A passenger's voluntary agreement to travel without the checked bag on the same flight as described in paragraph (g) of this section.",
+      "(g) Voluntary separation from bag. A carrier may require a passenger who fails to meet the minimum check-in time requirement for a flight or is a standby passenger for a flight (i.e., a passenger who lacks a reservation on that flight and is waiting at the gate for a seat to be available on the flight) to agree to a new baggage delivery date and location in situations where the carrier is unable to place the passenger's checked bag on that flight because of the limited time available. The carrier must not require the passenger to waive the right to a refund of bag fees if the bag is lost, the right to compensation for damaged, lost, or pilfered bags, or the right to incidental expenses reimbursement arising from delayed bags beyond the agreed upon delivery date, consistent with the Department's regulation in 14 CFR part 254 and applicable international treaties."
+     ]
+    },
+    {
+     "citation": "14 CFR 260.6",
+     "heading": "Refunding fare for flights cancelled or significantly delayed or changed by carriers",
+     "url": "https://www.ecfr.gov/current/title-14/section-260.6",
+     "paragraphs": [
+      "(a) Carriers' obligation to provide refunds—(1) Carriers' obligation. A covered carrier that is the merchant of record must provide a full and prompt refund of the airfare, including any taxes and ancillary fees, as set forth in paragraph (a)(2) of this section to a consumer that holds a nonrefundable ticket on a scheduled flight to, from, or within the United States for any cancelled flight or significantly delayed or changed flight where the consumer chooses not to:",
+      "(i) Fly on the significantly delayed or changed flight or accept rebooking on an alternative flight; or",
+      "(ii) Accept any voucher, credit, or other form of compensation offered by the air carrier or foreign air carrier pursuant to paragraph (c) of this section.",
+      "(2) Automatic refunds. A full refund of the airfare, including any taxes and ancillary fees, is due to a consumer as described in paragraphs (a)(2)(i) through (iii) of this section:",
+      "(i) A flight is canceled and a consumer is not offered an alternative flight or any voucher, credit, or other form of compensation by the air carrier or foreign air carrier pursuant to paragraph (c) of this section;",
+      "(ii) A consumer rejects the significantly delayed or changed flight, rebooking on an alternative flight, or any voucher, credit, or other form of compensation offered by the covered carrier pursuant to paragraph (c) of this section; or",
+      "(iii) A consumer does not respond to an offer of:",
+      "(A) A significantly delayed or changed flight or an alternative flight and the flight departs without the consumer; or",
+      "(B) A voucher, credit, or other form of compensation by the date on which the cancelled flight was scheduled to depart or the date that the significantly delayed or changed flight departs.",
+      "(b) Individuals with a disability. A carrier that is the merchant of record must provide a full and prompt refund to an individual with a disability upon notification by the individual with a disability that he/she does not want to continue travel because of the significant changes described in paragraphs (b)(1) through (3) of this section. The covered carrier must also provide a full and prompt refund to any individuals in the same reservation as the individual with a disability who do not want to continue travel without the individual with a disability in situations described in paragraphs (b)(1) through (3).",
+      "(1) The individual with a disability is downgraded to a lower class of service that results in one or more accessibility features needed by the individual becoming unavailable.",
+      "(2) The individual with a disability is scheduled to travel through one or more connecting airports that are different from the original itinerary.",
+      "(3) The individual with a disability is scheduled to travel on a substitute aircraft on which one or more accessibility features available on the original aircraft needed by the individual are unavailable.",
+      "(c) Alternative to refund. A covered carrier may offer a voucher, credit, or other form of compensation as an explicit alternative to providing a refund required by paragraph (a) of this section if:",
+      "(1) The offer includes a clear and conspicuous notice of—",
+      "(i) The terms of the offer as specified in § 260.8; and",
+      "(ii) The consumer's right to a full refund under this section.",
+      "(2) The voucher, credit, or other form of compensation offered explicitly as an alternative to providing a refund required by paragraph (a) of this section remains valid and redeemable by the consumer for a period of at least five years from the date on which such voucher, credit, or other form of compensation is issued;",
+      "(3) Upon the issuance of such voucher, credit, or other form of compensation, a covered carrier notifies the recipient of the expiration date of the voucher, credit, or other form of compensation; and",
+      "(4) Upon request by an individual who self identifies as an individual with a disability a covered carrier provides a notification under paragraph (c)(3) of this section in an electronic format accessible to the recipient.",
+      "(d) Carriers' obligation to notify ticket agents. In situations where a ticket agent is the merchant of record for the transaction, after receiving a refund request by a consumer through the ticket agent, the carrier that canceled or significantly delayed or changed the flight must inform the ticket agent without delay whether the consumer is eligible for a refund under this section (i.e., whether the consumer has accepted the significantly changed flight, the alternative flight, or other compensation offered in lieu of refunds).",
+      "(e) Carriers' obligation to transfer funds to ticket agents. In situations where a ticket agent is responsible for providing the refund to the consumer pursuant to 14 CFR 399.80(l) and the ticket agent does not possess the funds of the consumer, that carrier that has the funds must promptly transfer the funds to the ticket agent."
+     ]
+    },
+    {
+     "citation": "14 CFR 260.7",
+     "heading": "Affirmative acceptance of an offer of alternative compensation",
+     "url": "https://www.ecfr.gov/current/title-14/section-260.7",
+     "paragraphs": [
+      "A covered carrier must not deem a consumer to have accepted an offer for travel credits, vouchers, or other compensation in lieu of a refund under § 260.6(c) unless the consumer affirmatively agrees to the alternative form of compensation."
+     ]
+    },
+    {
+     "citation": "14 CFR 260.8",
+     "heading": "Disclosing material restrictions, conditions, or limitations",
+     "url": "https://www.ecfr.gov/current/title-14/section-260.8",
+     "paragraphs": [
+      "In carrying out the requirements of § 260.6(c), a covered carrier must clearly and conspicuously disclose, no later than at the time of voucher or credit offer, any material restrictions, limitations, or conditions on travel credits, vouchers, or other compensation, including but not limited to validity period, advance purchase requirement, capacity restrictions, and blackout dates, regardless of whether consumers are entitled to a refund."
+     ]
+    },
+    {
+     "citation": "14 CFR 260.9",
+     "heading": "Notification to consumers",
+     "url": "https://www.ecfr.gov/current/title-14/section-260.9",
+     "paragraphs": [
+      "(a) Upon the occurrence of a flight cancellation or a significant delay or change, a covered carrier must timely notify affected consumers about the cancellation or significant delay or change, and the information relating to any alternative to refund as provided in § 260.6(c).",
+      "(b) Covered air carriers must ensure that their passenger notification systems notify passengers owed a refund pursuant to § 260.6(a) and (b) of their right to receive a refund. Covered carriers that provide notification subscription services to passengers must ensure notifications under this paragraph be provided through media that the carriers offer and the subscribers choose, including emails, text messages, and push notices from mobile apps."
+     ]
+    },
+    {
+     "citation": "14 CFR 260.10",
+     "heading": "Providing prompt refunds",
+     "url": "https://www.ecfr.gov/current/title-14/section-260.10",
+     "paragraphs": [
+      "When a refund of a fare or a fee for an ancillary service, including a fee for lost or significantly delayed checked baggage, is due pursuant to this part, the refund must be issued promptly in the original form of payment (i.e., money is returned to an individual using whatever payment method the individual used to make the original payment, such as a check, credit card, debit card, cash, or airline miles) unless the consumer agrees to receive the refunds in a different form of payment that is a cash equivalent as defined in § 260.2. Carriers may not retain a processing fee for issuing refunds that are due."
+     ]
+    },
+    {
+     "citation": "14 CFR 260.11",
+     "heading": "Contract of Carriage provisions related to refunds",
+     "url": "https://www.ecfr.gov/current/title-14/section-260.11",
+     "paragraphs": [
+      "A carrier must not include terms or conditions in its contract of carriage inconsistent with the carriers' obligations as specified by this part. Any such action will be considered an unfair and deceptive practice within the meaning of 49 U.S.C. 41712."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Lost or damaged baggage",
+   "citation": "14 CFR Part 254",
+   "url": "https://www.ecfr.gov/current/title-14/part-254",
+   "as_of": "2026-12-28",
+   "sections": [
+    {
+     "citation": "14 CFR 254.1",
+     "heading": "Purpose",
+     "url": "https://www.ecfr.gov/current/title-14/section-254.1",
+     "paragraphs": [
+      "The purpose of this part is to establish rules for the carriage of baggage in interstate and intrastate air transportation. The part sets permissible limitations of air carrier liability for loss, damage, or delay in the carriage of passenger baggage and requires air carriers to provide certain types of notice to passengers."
+     ]
+    },
+    {
+     "citation": "14 CFR 254.2",
+     "heading": "Applicability",
+     "url": "https://www.ecfr.gov/current/title-14/section-254.2",
+     "paragraphs": [
+      "This part applies to any air carrier that provides charter or scheduled passenger service in interstate or intrastate air transportation."
+     ]
+    },
+    {
+     "citation": "14 CFR 254.3",
+     "heading": "Definitions",
+     "url": "https://www.ecfr.gov/current/title-14/section-254.3",
+     "paragraphs": [
+      "Large aircraft means any aircraft designed to have a maximum passenger capacity of more than 60 seats."
+     ]
+    },
+    {
+     "citation": "14 CFR 254.4",
+     "heading": "Carrier liability",
+     "url": "https://www.ecfr.gov/current/title-14/section-254.4",
+     "paragraphs": [
+      "On any flight segment using large aircraft, or on any flight segment that is included on the same ticket as another flight segment that uses large aircraft, an air carrier shall not limit its liability for provable direct or consequential damages resulting from the disappearance of, damage to, or delay in delivery of a passenger's personal property, including baggage, in its custody to an amount less than $4,700 for each passenger."
+     ]
+    },
+    {
+     "citation": "14 CFR 254.5",
+     "heading": "Notice requirement",
+     "url": "https://www.ecfr.gov/current/title-14/section-254.5",
+     "paragraphs": [
+      "In any flight segment using large aircraft, or on any flight segment that is included on the same ticket as another flight segment that uses large aircraft, an air carrier shall provide to passengers, by conspicuous written material included on or with its ticket, either:",
+      "(a) Notice of any monetary limitation on its baggage liability to passengers; or",
+      "(b) The following notice: “Federal rules require any limit on an airline's baggage liability to be at least $4,700 per passenger.”"
+     ]
+    },
+    {
+     "citation": "14 CFR 254.6",
+     "heading": "Periodic adjustments",
+     "url": "https://www.ecfr.gov/current/title-14/section-254.6",
+     "paragraphs": [
+      "The Department of Transportation will review the domestic baggage liability limit prescribed in this part every two years. The Department will use the Consumer Price Index for All Urban Consumers as of July of each review year to calculate the revised domestic baggage liability limit amount. The Department will use the following formula: $2500 × (a/b) rounded to the nearest $100, where a = July CPI-U of year of current adjustment and b = the CPI-U figure in December 1999 when the inflation adjustment provision was added to this part."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Small drones",
+   "citation": "14 CFR Part 107",
+   "url": "https://www.ecfr.gov/current/title-14/part-107",
+   "as_of": "2026-12-28",
+   "sections": [
+    {
+     "citation": "14 CFR 107.1",
+     "heading": "Applicability",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.1",
+     "paragraphs": [
+      "(a) Except as provided in paragraph (b) of this section, this part applies to the registration, airman certification, and operation of civil small unmanned aircraft systems within the United States. This part also applies to the eligibility of civil small unmanned aircraft systems to operate over human beings in the United States.",
+      "(b) This part does not apply to the following:",
+      "(1) Air carrier operations;",
+      "(2) Any aircraft subject to the provisions of 49 U.S.C. 44809;",
+      "(3) Any operation that the holder of an exemption under section 333 of Public Law 112-95 or 49 U.S.C. 44807 elects to conduct pursuant to the exemption, unless otherwise specified in the exemption; or",
+      "(4) Any operation that a person elects to conduct under part 91 of this chapter with a small unmanned aircraft system that has been issued an airworthiness certificate."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.2",
+     "heading": "Applicability of certification procedures for products and articles",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.2",
+     "paragraphs": [
+      "The provisions of part 21 of this chapter do not apply to small unmanned aircraft systems operated under this part unless the small unmanned aircraft system will operate over human beings in accordance with § 107.140."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.3",
+     "heading": "Definitions",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.3",
+     "paragraphs": [
+      "The following definitions apply to this part. If there is a conflict between the definitions of this part and definitions specified in § 1.1 of this chapter, the definitions in this part control for purposes of this part:",
+      "Control station means an interface used by the remote pilot to control the flight path of the small unmanned aircraft.",
+      "Corrective lenses means spectacles or contact lenses.",
+      "Declaration of compliance means a record submitted to the FAA that certifies the small unmanned aircraft conforms to the Category 2 or Category 3 requirements under subpart D of this part.",
+      "Small unmanned aircraft means an unmanned aircraft weighing less than 55 pounds on takeoff, including everything that is on board or otherwise attached to the aircraft.",
+      "Small unmanned aircraft system (small UAS) means a small unmanned aircraft and its associated elements (including communication links and the components that control the small unmanned aircraft) that are required for the safe and efficient operation of the small unmanned aircraft in the national airspace system.",
+      "Unmanned aircraft means an aircraft operated without the possibility of direct human intervention from within or on the aircraft.",
+      "Visual observer means a person who is designated by the remote pilot in command to assist the remote pilot in command and the person manipulating the flight controls of the small UAS to see and avoid other air traffic or objects aloft or on the ground."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.7",
+     "heading": "Inspection, testing, and demonstration of compliance",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.7",
+     "paragraphs": [
+      "(a) A remote pilot in command, owner, or person manipulating the flight controls of a small unmanned aircraft system must—",
+      "(1) Have in that person's physical possession and readily accessible the remote pilot certificate with a small UAS rating and identification when exercising the privileges of that remote pilot certificate.",
+      "(2) Present his or her remote pilot certificate with a small UAS rating and identification that contains the information listed at § 107.67(b)(1) through (3) for inspection upon a request from—",
+      "(i) The Administrator;",
+      "(ii) An authorized representative of the National Transportation Safety Board;",
+      "(iii) Any Federal, State, or local law enforcement officer; or",
+      "(iv) An authorized representative of the Transportation Security Administration.",
+      "(3) Make available, upon request, to the Administrator any document, record, or report required to be kept under the regulations of this chapter.",
+      "(b) The remote pilot in command, visual observer, owner, operator, or person manipulating the flight controls of a small unmanned aircraft system must, upon request, allow the Administrator to make any test or inspection of the small unmanned aircraft system, the remote pilot in command, the person manipulating the flight controls of a small unmanned aircraft system, and, if applicable, the visual observer to determine compliance with this part.",
+      "(c) Any person holding an FAA-accepted declaration of compliance under subpart D of this part must, upon request, make available to the Administrator:",
+      "(1) The declaration of compliance required under subpart D of this part; and",
+      "(2) Any other document, record, or report required to be kept under the regulations of this chapter.",
+      "(d) Any person holding an FAA-accepted declaration of compliance under subpart D of this part must, upon request, allow the Administrator to inspect its facilities, technical data, and any manufactured small UAS and witness any tests necessary to determine compliance with that subpart."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.9",
+     "heading": "Safety event reporting",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.9",
+     "paragraphs": [
+      "No later than 10 calendar days after an operation that meets the criteria of either paragraph (a) or (b) of this section, a remote pilot in command must report to the FAA, in a manner acceptable to the Administrator, any operation of the small unmanned aircraft involving at least:",
+      "(a) Serious injury to any person or any loss of consciousness; or",
+      "(b) Damage to any property, other than the small unmanned aircraft, unless one of the following conditions is satisfied:",
+      "(1) The cost of repair (including materials and labor) does not exceed $500; or",
+      "(2) The fair market value of the property does not exceed $500 in the event of total loss."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.11",
+     "heading": "Applicability",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.11",
+     "paragraphs": [
+      "This subpart applies to the operation of all civil small unmanned aircraft systems subject to this part."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.12",
+     "heading": "Requirement for a remote pilot certificate with a small UAS rating",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.12",
+     "paragraphs": [
+      "(a) Except as provided in paragraph (c) of this section, no person may manipulate the flight controls of a small unmanned aircraft system unless:",
+      "(1) That person has a remote pilot certificate with a small UAS rating issued pursuant to subpart C of this part and satisfies the requirements of § 107.65; or",
+      "(2) That person is under the direct supervision of a remote pilot in command and the remote pilot in command has the ability to immediately take direct control of the flight of the small unmanned aircraft.",
+      "(b) Except as provided in paragraph (c) of this section, no person may act as a remote pilot in command unless that person has a remote pilot certificate with a small UAS rating issued pursuant to Subpart C of this part and satisfies the requirements of § 107.65.",
+      "(c) The Administrator may, consistent with international standards, authorize an airman to operate a civil foreign-registered small unmanned aircraft without an FAA-issued remote pilot certificate with a small UAS rating."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.13",
+     "heading": "Registration",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.13",
+     "paragraphs": [
+      "A person operating a civil small unmanned aircraft system for purposes of flight must comply with the provisions of § 91.203(a)(2) of this chapter."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.15",
+     "heading": "Condition for safe operation",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.15",
+     "paragraphs": [
+      "(a) No person may operate a civil small unmanned aircraft system unless it is in a condition for safe operation. Prior to each flight, the remote pilot in command must check the small unmanned aircraft system to determine whether it is in a condition for safe operation.",
+      "(b) No person may continue flight of the small unmanned aircraft when he or she knows or has reason to know that the small unmanned aircraft system is no longer in a condition for safe operation."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.17",
+     "heading": "Medical condition",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.17",
+     "paragraphs": [
+      "No person may manipulate the flight controls of a small unmanned aircraft system or act as a remote pilot in command, visual observer, or direct participant in the operation of the small unmanned aircraft if he or she knows or has reason to know that he or she has a physical or mental condition that would interfere with the safe operation of the small unmanned aircraft system."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.19",
+     "heading": "Remote pilot in command",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.19",
+     "paragraphs": [
+      "(a) A remote pilot in command must be designated before or during the flight of the small unmanned aircraft.",
+      "(b) The remote pilot in command is directly responsible for and is the final authority as to the operation of the small unmanned aircraft system.",
+      "(c) The remote pilot in command must ensure that the small unmanned aircraft will pose no undue hazard to other people, other aircraft, or other property in the event of a loss of control of the small unmanned aircraft for any reason.",
+      "(d) The remote pilot in command must ensure that the small UAS operation complies with all applicable regulations of this chapter.",
+      "(e) The remote pilot in command must have the ability to direct the small unmanned aircraft to ensure compliance with the applicable provisions of this chapter."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.21",
+     "heading": "In-flight emergency",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.21",
+     "paragraphs": [
+      "(a) In an in-flight emergency requiring immediate action, the remote pilot in command may deviate from any rule of this part to the extent necessary to meet that emergency.",
+      "(b) Each remote pilot in command who deviates from a rule under paragraph (a) of this section must, upon request of the Administrator, send a written report of that deviation to the Administrator."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.23",
+     "heading": "Hazardous operation",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.23",
+     "paragraphs": [
+      "No person may:",
+      "(a) Operate a small unmanned aircraft system in a careless or reckless manner so as to endanger the life or property of another; or",
+      "(b) Allow an object to be dropped from a small unmanned aircraft in a manner that creates an undue hazard to persons or property."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.25",
+     "heading": "Operation from a moving vehicle or aircraft",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.25",
+     "paragraphs": [
+      "No person may operate a small unmanned aircraft system—",
+      "(a) From a moving aircraft; or",
+      "(b) From a moving land or water-borne vehicle unless the small unmanned aircraft is flown over a sparsely populated area and is not transporting another person's property for compensation or hire."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.27",
+     "heading": "Alcohol or drugs",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.27",
+     "paragraphs": [
+      "A person manipulating the flight controls of a small unmanned aircraft system or acting as a remote pilot in command or visual observer must comply with the provisions of §§ 91.17 and 91.19 of this chapter."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.29",
+     "heading": "Operation at night",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.29",
+     "paragraphs": [
+      "(a) Except as provided in paragraph (d) of this section, no person may operate a small unmanned aircraft system at night unless—",
+      "(1) The remote pilot in command of the small unmanned aircraft has completed an initial knowledge test or training, as applicable, under § 107.65 after April 6, 2021; and",
+      "(2) The small unmanned aircraft has lighted anti-collision lighting visible for at least 3 statute miles that has a flash rate sufficient to avoid a collision. The remote pilot in command may reduce the intensity of, but may not extinguish, the anti-collision lighting if he or she determines that, because of operating conditions, it would be in the interest of safety to do so.",
+      "(b) No person may operate a small unmanned aircraft system during periods of civil twilight unless the small unmanned aircraft has lighted anti-collision lighting visible for at least 3 statute miles that has a flash rate sufficient to avoid a collision. The remote pilot in command may reduce the intensity of, but may not extinguish, the anti-collision lighting if he or she determines that, because of operating conditions, it would be in the interest of safety to do so.",
+      "(c) For purposes of paragraph (b) of this section, civil twilight refers to the following:",
+      "(1) Except for Alaska, a period of time that begins 30 minutes before official sunrise and ends at official sunrise;",
+      "(2) Except for Alaska, a period of time that begins at official sunset and ends 30 minutes after official sunset; and",
+      "(3) In Alaska, the period of civil twilight as defined in the Air Almanac.",
+      "(d) After May 17, 2021, no person may operate a small unmanned aircraft system at night in accordance with a certificate of waiver issued prior to April 21, 2021 under § 107.200. The certificates of waiver issued prior to March 16, 2021 under § 107.200 that authorize deviation from § 107.29 terminate on May 17, 2021."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.31",
+     "heading": "Visual line of sight aircraft operation",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.31",
+     "paragraphs": [
+      "(a) With vision that is unaided by any device other than corrective lenses, the remote pilot in command, the visual observer (if one is used), and the person manipulating the flight control of the small unmanned aircraft system must be able to see the unmanned aircraft throughout the entire flight in order to:",
+      "(1) Know the unmanned aircraft's location;",
+      "(2) Determine the unmanned aircraft's attitude, altitude, and direction of flight;",
+      "(3) Observe the airspace for other air traffic or hazards; and",
+      "(4) Determine that the unmanned aircraft does not endanger the life or property of another.",
+      "(b) Throughout the entire flight of the small unmanned aircraft, the ability described in paragraph (a) of this section must be exercised by either:",
+      "(1) The remote pilot in command and the person manipulating the flight controls of the small unmanned aircraft system; or",
+      "(2) A visual observer."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.33",
+     "heading": "Visual observer",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.33",
+     "paragraphs": [
+      "If a visual observer is used during the aircraft operation, all of the following requirements must be met:",
+      "(a) The remote pilot in command, the person manipulating the flight controls of the small unmanned aircraft system, and the visual observer must maintain effective communication with each other at all times.",
+      "(b) The remote pilot in command must ensure that the visual observer is able to see the unmanned aircraft in the manner specified in § 107.31.",
+      "(c) The remote pilot in command, the person manipulating the flight controls of the small unmanned aircraft system, and the visual observer must coordinate to do the following:",
+      "(1) Scan the airspace where the small unmanned aircraft is operating for any potential collision hazard; and",
+      "(2) Maintain awareness of the position of the small unmanned aircraft through direct visual observation."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.35",
+     "heading": "Operation of multiple small unmanned aircraft",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.35",
+     "paragraphs": [
+      "A person may not manipulate flight controls or act as a remote pilot in command or visual observer in the operation of more than one unmanned aircraft at the same time."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.36",
+     "heading": "Carriage of hazardous material",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.36",
+     "paragraphs": [
+      "A small unmanned aircraft may not carry hazardous material. For purposes of this section, the term hazardous material is defined in 49 CFR 171.8."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.37",
+     "heading": "Operation near aircraft; right-of-way rules",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.37",
+     "paragraphs": [
+      "(a) Each small unmanned aircraft must yield the right of way to all aircraft, airborne vehicles, and launch and reentry vehicles. Yielding the right of way means that the small unmanned aircraft must give way to the aircraft or vehicle and may not pass over, under, or ahead of it unless well clear.",
+      "(b) No person may operate a small unmanned aircraft so close to another aircraft as to create a collision hazard."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.39",
+     "heading": "Operation over human beings",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.39",
+     "paragraphs": [
+      "No person may operate a small unmanned aircraft over a human being unless—",
+      "(a) That human being is directly participating in the operation of the small unmanned aircraft;",
+      "(b) That human being is located under a covered structure or inside a stationary vehicle that can provide reasonable protection from a falling small unmanned aircraft; or",
+      "(c) The operation meets the requirements of at least one of the operational categories specified in subpart D of this part."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.41",
+     "heading": "Operation in certain airspace",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.41",
+     "paragraphs": [
+      "No person may operate a small unmanned aircraft in Class B, Class C, or Class D airspace or within the lateral boundaries of the surface area of Class E airspace designated for an airport unless that person has prior authorization from Air Traffic Control (ATC)."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.43",
+     "heading": "Operation in the vicinity of airports",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.43",
+     "paragraphs": [
+      "No person may operate a small unmanned aircraft in a manner that interferes with operations and traffic patterns at any airport, heliport, or seaplane base."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.45",
+     "heading": "Operation in prohibited or restricted areas",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.45",
+     "paragraphs": [
+      "No person may operate a small unmanned aircraft in prohibited or restricted areas unless that person has permission from the using or controlling agency, as appropriate."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.47",
+     "heading": "Flight restrictions in the proximity of certain areas designated by notice to airmen",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.47",
+     "paragraphs": [
+      "A person acting as a remote pilot in command must comply with the provisions of §§ 91.137 through 91.145 and 99.7 of this chapter."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.49",
+     "heading": "Preflight familiarization, inspection, and actions for aircraft operation",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.49",
+     "paragraphs": [
+      "Prior to flight, the remote pilot in command must:",
+      "(a) Assess the operating environment, considering risks to persons and property in the immediate vicinity both on the surface and in the air. This assessment must include:",
+      "(1) Local weather conditions;",
+      "(2) Local airspace and any flight restrictions;",
+      "(3) The location of persons and property on the surface; and",
+      "(4) Other ground hazards.",
+      "(b) Ensure that all persons directly participating in the small unmanned aircraft operation are informed about the operating conditions, emergency procedures, contingency procedures, roles and responsibilities, and potential hazards;",
+      "(c) Ensure that all control links between ground control station and the small unmanned aircraft are working properly;",
+      "(d) If the small unmanned aircraft is powered, ensure that there is enough available power for the small unmanned aircraft system to operate for the intended operational time;",
+      "(e) Ensure that any object attached or carried by the small unmanned aircraft is secure and does not adversely affect the flight characteristics or controllability of the aircraft; and",
+      "(f) If the operation will be conducted over human beings under subpart D of this part, ensure that the aircraft meets the requirements of § 107.110, § 107.120(a), § 107.130(a), or § 107.140, as applicable."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.51",
+     "heading": "Operating limitations for small unmanned aircraft",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.51",
+     "paragraphs": [
+      "A remote pilot in command and the person manipulating the flight controls of the small unmanned aircraft system must comply with all of the following operating limitations when operating a small unmanned aircraft system:",
+      "(a) The groundspeed of the small unmanned aircraft may not exceed 87 knots (100 miles per hour).",
+      "(b) The altitude of the small unmanned aircraft cannot be higher than 400 feet above ground level, unless the small unmanned aircraft:",
+      "(1) Is flown within a 400-foot radius of a structure; and",
+      "(2) Does not fly higher than 400 feet above the structure's immediate uppermost limit.",
+      "(c) The minimum flight visibility, as observed from the location of the control station must be no less than 3 statute miles. For purposes of this section, flight visibility means the average slant distance from the control station at which prominent unlighted objects may be seen and identified by day and prominent lighted objects may be seen and identified by night.",
+      "(d) The minimum distance of the small unmanned aircraft from clouds must be no less than:",
+      "(1) 500 feet below the cloud; and",
+      "(2) 2,000 feet horizontally from the cloud."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.52",
+     "heading": "ATC transponder equipment prohibition",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.52",
+     "paragraphs": [
+      "Unless otherwise authorized by the Administrator, no person may operate a small unmanned aircraft system under this part with a transponder on."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.53",
+     "heading": "Automatic Dependent Surveillance-Broadcast (ADS-B) Out prohibition",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.53",
+     "paragraphs": [
+      "Unless otherwise authorized by the Administrator, no person may operate a small unmanned aircraft system under this part with ADS-B Out equipment in transmit mode."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.56",
+     "heading": "Applicability",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.56",
+     "paragraphs": [
+      "This subpart prescribes the requirements for issuing a remote pilot certificate with a small UAS rating."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.57",
+     "heading": "Offenses involving alcohol or drugs",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.57",
+     "paragraphs": [
+      "(a) A conviction for the violation of any Federal or State statute relating to the growing, processing, manufacture, sale, disposition, possession, transportation, or importation of narcotic drugs, marijuana, or depressant or stimulant drugs or substances is grounds for:",
+      "(1) Denial of an application for a remote pilot certificate with a small UAS rating for a period of up to 1 year after the date of final conviction; or",
+      "(2) Suspension or revocation of a remote pilot certificate with a small UAS rating.",
+      "(b) Committing an act prohibited by § 91.17(a) or § 91.19(a) of this chapter is grounds for:",
+      "(1) Denial of an application for a remote pilot certificate with a small UAS rating for a period of up to 1 year after the date of that act; or",
+      "(2) Suspension or revocation of a remote pilot certificate with a small UAS rating."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.59",
+     "heading": "Refusal to submit to an alcohol test or to furnish test results",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.59",
+     "paragraphs": [
+      "A refusal to submit to a test to indicate the percentage by weight of alcohol in the blood, when requested by a law enforcement officer in accordance with § 91.17(c) of this chapter, or a refusal to furnish or authorize the release of the test results requested by the Administrator in accordance with § 91.17(c) or (d) of this chapter, is grounds for:",
+      "(a) Denial of an application for a remote pilot certificate with a small UAS rating for a period of up to 1 year after the date of that refusal; or",
+      "(b) Suspension or revocation of a remote pilot certificate with a small UAS rating."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.61",
+     "heading": "Eligibility",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.61",
+     "paragraphs": [
+      "Subject to the provisions of §§ 107.57 and 107.59, in order to be eligible for a remote pilot certificate with a small UAS rating under this subpart, a person must:",
+      "(a) Be at least 16 years of age;",
+      "(b) Be able to read, speak, write, and understand the English language. If the applicant is unable to meet one of these requirements due to medical reasons, the FAA may place such operating limitations on that applicant's certificate as are necessary for the safe operation of the small unmanned aircraft;",
+      "(c) Not know or have reason to know that he or she has a physical or mental condition that would interfere with the safe operation of a small unmanned aircraft system; and",
+      "(d) Demonstrate aeronautical knowledge by satisfying one of the following conditions, in a manner acceptable to the Administrator:",
+      "(1) Pass an initial aeronautical knowledge test covering the areas of knowledge specified in § 107.73; or",
+      "(2) If a person holds a pilot certificate (other than a student pilot certificate) issued under part 61 of this chapter and meets the flight review requirements specified in § 61.56, complete training covering the areas of knowledge specified in § 107.74."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.63",
+     "heading": "Issuance of a remote pilot certificate with a small UAS rating",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.63",
+     "paragraphs": [
+      "An applicant for a remote pilot certificate with a small UAS rating under this subpart must make the application in a form and manner acceptable to the Administrator.",
+      "(a) The application must include either:",
+      "(1) Evidence showing that the applicant passed an initial aeronautical knowledge test. If applying using a paper application, this evidence must be an airman knowledge test report showing passage of the knowledge test; or",
+      "(2) If a person holds a pilot certificate (other than a student pilot certificate) issued under part 61 of this chapter and meets the flight review requirements specified in § 61.56, a certificate of completion of an initial training course under this part that covers the areas of knowledge specified in § 107.74.",
+      "(b) If the application is being made pursuant to paragraph (a)(2) of this section:",
+      "(1) The application must be submitted to the responsible Flight Standards office, a designated pilot examiner, an airman certification representative for a pilot school, a certificated flight instructor, or other person authorized by the Administrator;",
+      "(2) The person accepting the application submission must verify the identity of the applicant in a manner acceptable to the Administrator; and",
+      "(3) The person making the application must, by logbook endorsement or other manner acceptable to the Administrator, show the applicant meets the flight review requirements specified in § 61.56 of this chapter."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.64",
+     "heading": "Temporary certificate",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.64",
+     "paragraphs": [
+      "(a) A temporary remote pilot certificate with a small UAS rating is issued for up to 120 calendar days, at which time a permanent certificate will be issued to a person whom the Administrator finds qualified under this part.",
+      "(b) A temporary remote pilot certificate with a small UAS rating expires:",
+      "(1) On the expiration date shown on the certificate;",
+      "(2) Upon receipt of the permanent certificate; or",
+      "(3) Upon receipt of a notice that the certificate sought is denied or revoked."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.65",
+     "heading": "Aeronautical knowledge recency",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.65",
+     "paragraphs": [
+      "A person may not exercise the privileges of a remote pilot in command with small UAS rating unless that person has accomplished one of the following in a manner acceptable to the Administrator within the previous 24 calendar months:",
+      "(a) Passed an initial aeronautical knowledge test covering the areas of knowledge specified in § 107.73;",
+      "(b) Completed recurrent training covering the areas of knowledge specified in § 107.73; or",
+      "(c) If a person holds a pilot certificate (other than a student pilot certificate) issued under part 61 of this chapter and meets the flight review requirements specified in § 61.56, completed training covering the areas of knowledge specified in § 107.74.",
+      "(d) A person who has passed a recurrent aeronautical knowledge test in a manner acceptable to the Administrator or who has satisfied the training requirement of paragraph (c) of this section prior to April 6, 2021 within the previous 24 calendar months is considered to be in compliance with the requirement of paragraph (b) or (c) of this section, as applicable."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.67",
+     "heading": "Knowledge tests: General procedures and passing grades",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.67",
+     "paragraphs": [
+      "(a) Knowledge tests prescribed by or under this part are given by persons and in the manner designated by the Administrator.",
+      "(b) An applicant for a knowledge test must have proper identification at the time of application that contains the applicant's:",
+      "(1) Photograph;",
+      "(2) Signature;",
+      "(3) Date of birth, which shows the applicant meets or will meet the age requirements of this part for the certificate and rating sought before the expiration date of the airman knowledge test report; and",
+      "(4) Permanent mailing address. If the applicant's permanent mailing address is a post office box number, then the applicant must also provide a current residential address.",
+      "(c) The minimum passing grade for the knowledge test will be specified by the Administrator."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.69",
+     "heading": "Knowledge tests: Cheating or other unauthorized conduct",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.69",
+     "paragraphs": [
+      "(a) An applicant for a knowledge test may not:",
+      "(1) Copy or intentionally remove any knowledge test;",
+      "(2) Give to another applicant or receive from another applicant any part or copy of a knowledge test;",
+      "(3) Give or receive assistance on a knowledge test during the period that test is being given;",
+      "(4) Take any part of a knowledge test on behalf of another person;",
+      "(5) Be represented by, or represent, another person for a knowledge test;",
+      "(6) Use any material or aid during the period that the test is being given, unless specifically authorized to do so by the Administrator; and",
+      "(7) Intentionally cause, assist, or participate in any act prohibited by this paragraph.",
+      "(b) An applicant who the Administrator finds has committed an act prohibited by paragraph (a) of this section is prohibited, for 1 year after the date of committing that act, from:",
+      "(1) Applying for any certificate, rating, or authorization issued under this chapter; and",
+      "(2) Applying for and taking any test under this chapter.",
+      "(c) Any certificate or rating held by an applicant may be suspended or revoked if the Administrator finds that person has committed an act prohibited by paragraph (a) of this section."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.71",
+     "heading": "Retesting after failure",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.71",
+     "paragraphs": [
+      "An applicant for a knowledge test who fails that test may not reapply for the test for 14 calendar days after failing the test."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.73",
+     "heading": "Knowledge and training",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.73",
+     "paragraphs": [
+      "An initial aeronautical knowledge test and recurrent training covers the following areas of knowledge:",
+      "(a) Applicable regulations relating to small unmanned aircraft system rating privileges, limitations, and flight operation;",
+      "(b) Airspace classification, operating requirements, and flight restrictions affecting small unmanned aircraft operation;",
+      "(c) Aviation weather sources and effects of weather on small unmanned aircraft performance;",
+      "(d) Small unmanned aircraft loading;",
+      "(e) Emergency procedures;",
+      "(f) Crew resource management;",
+      "(g) Radio communication procedures;",
+      "(h) Determining the performance of the small unmanned aircraft;",
+      "(i) Physiological effects of drugs and alcohol;",
+      "(j) Aeronautical decision-making and judgment;",
+      "(k) Airport operations;",
+      "(l) Maintenance and preflight inspection procedures; and",
+      "(m) Operation at night."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.74",
+     "heading": "Small unmanned aircraft system training",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.74",
+     "paragraphs": [
+      "Training for pilots who hold a pilot certificate (other than a student pilot certificate) issued under part 61 of this chapter and meet the flight review requirements specified in § 61.56 covers the following areas of knowledge:",
+      "(a) Applicable regulations relating to small unmanned aircraft system rating privileges, limitations, and flight operation;",
+      "(b) Effects of weather on small unmanned aircraft performance;",
+      "(c) Small unmanned aircraft loading;",
+      "(d) Emergency procedures;",
+      "(e) Crew resource management;",
+      "(f) Determining the performance of the small unmanned aircraft;",
+      "(g) Maintenance and preflight inspection procedures; and",
+      "(h) Operation at night."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.77",
+     "heading": "Change of name or address",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.77",
+     "paragraphs": [
+      "(a) Change of name. An application to change the name on a certificate issued under this subpart must be accompanied by the applicant's:",
+      "(1) Remote pilot certificate with small UAS rating; and",
+      "(2) A copy of the marriage license, court order, or other document verifying the name change.",
+      "(b) The documents in paragraph (a) of this section will be returned to the applicant after inspection.",
+      "(c) Change of address. The holder of a remote pilot certificate with small UAS rating issued under this subpart who has made a change in permanent mailing address may not, after 30 days from that date, exercise the privileges of the certificate unless the holder has notified the FAA of the change in address using one of the following methods:",
+      "(1) By letter to the FAA Airman Certification Branch, P.O. Box 25082, Oklahoma City, OK 73125 providing the new permanent mailing address, or if the permanent mailing address includes a post office box number, then the holder's current residential address; or",
+      "(2) By using the FAA Web site portal at www.faa.gov providing the new permanent mailing address, or if the permanent mailing address includes a post office box number, then the holder's current residential address."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.79",
+     "heading": "Voluntary surrender of certificate",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.79",
+     "paragraphs": [
+      "(a) The holder of a certificate issued under this subpart may voluntarily surrender it for cancellation.",
+      "(b) Any request made under paragraph (a) of this section must include the following signed statement or its equivalent: “I voluntarily surrender my remote pilot certificate with a small UAS rating for cancellation. This request is made for my own reasons, with full knowledge that my certificate will not be reissued to me unless I again complete the requirements specified in §§ 107.61 and 107.63.”"
+     ]
+    },
+    {
+     "citation": "14 CFR 107.100",
+     "heading": "Applicability",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.100",
+     "paragraphs": [
+      "This subpart prescribes the eligibility and operating requirements for civil small unmanned aircraft to operate over human beings or over moving vehicles in the United States, in addition to those operations permitted by § 107.39(a) and (b)."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.105",
+     "heading": "Limitations on operations over human beings",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.105",
+     "paragraphs": [
+      "Except as provided in §§ 107.39(a) and (b) and 107.145, a remote pilot in command may conduct operations over human beings only in accordance with the following, as applicable: § 107.110 for Category 1 operations; §§ 107.115 and 107.120 for Category 2 operations; §§ 107.125 and 107.130 for Category 3 operations; or § 107.140 for Category 4 operations."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.110",
+     "heading": "Category 1 operations",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.110",
+     "paragraphs": [
+      "To conduct Category 1 operations—",
+      "(a) A remote pilot in command must use a small unmanned aircraft that—",
+      "(1) Weighs 0.55 pounds or less on takeoff and throughout the duration of each operation under Category 1, including everything that is on board or otherwise attached to the aircraft; and",
+      "(2) Does not contain any exposed rotating parts that would lacerate human skin upon impact with a human being.",
+      "(b) No remote pilot in command may operate a small unmanned aircraft in sustained flight over open-air assemblies of human beings unless the operation meets the requirements of either § 89.110 or § 89.115(a) of this chapter."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.115",
+     "heading": "Category 2 operations: Operating requirements",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.115",
+     "paragraphs": [
+      "To conduct Category 2 operations—",
+      "(a) A remote pilot in command must use a small unmanned aircraft that—",
+      "(1) Is eligible for Category 2 operations pursuant to § 107.120(a);",
+      "(2) Is listed on an FAA-accepted declaration of compliance as eligible for Category 2 operations in accordance with § 107.160; and",
+      "(3) Is labeled as eligible to conduct Category 2 operations in accordance with § 107.120(b)(1).",
+      "(b) No remote pilot in command may operate a small unmanned aircraft in sustained flight over open-air assemblies of human beings unless the operation meets the requirements of either § 89.110 or § 89.115(a) of this chapter."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.120",
+     "heading": "Category 2 operations: Eligibility of small unmanned aircraft and other applicant requirements",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.120",
+     "paragraphs": [
+      "(a) To be eligible for use in Category 2 operations, the small unmanned aircraft must be designed, produced, or modified such that it—",
+      "(1) Will not cause injury to a human being that is equivalent to or greater than the severity of injury caused by a transfer of 11 foot-pounds of kinetic energy upon impact from a rigid object;",
+      "(2) Does not contain any exposed rotating parts that would lacerate human skin upon impact with a human being; and",
+      "(3) Does not contain any safety defects.",
+      "(b) The applicant for a declaration of compliance for a small unmanned aircraft that is eligible for use in Category 2 operations in accordance with paragraph (a) of this section, must meet all of the following requirements for the applicant's unmanned aircraft to be used in Category 2 operations:",
+      "(1) Display a label on the small unmanned aircraft indicating eligibility to conduct Category 2 operations. The label must be in English and be legible, prominent, and permanently affixed to the small unmanned aircraft.",
+      "(2) Have remote pilot operating instructions that apply to the operation of the small unmanned aircraft system. The applicant for a declaration of compliance must make available these instructions upon sale or transfer of the aircraft or use of the aircraft by someone other than the applicant who submitted a declaration of compliance pursuant to § 107.160. Such instructions must address, at a minimum—",
+      "(i) A system description that includes the required small unmanned aircraft system components, any system limitations, and the declared category or categories of operation;",
+      "(ii) Modifications that will not change the ability of the small unmanned aircraft system to meet the requirements for the category or categories of operation the small unmanned aircraft system is eligible to conduct; and",
+      "(iii) Instructions for how to verify and change the mode or configuration of the small unmanned aircraft system, if they are variable.",
+      "(3) Maintain a product support and notification process. The applicant for a declaration of compliance must maintain product support and notification procedures to notify the public and the FAA of—",
+      "(i) Any defect or condition that causes the small unmanned aircraft to no longer meet the requirements of this subpart; and",
+      "(ii) Any identified safety defect that causes the small unmanned aircraft to exceed a low probability of casualty."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.125",
+     "heading": "Category 3 operations: Operating requirements",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.125",
+     "paragraphs": [
+      "To conduct Category 3 operations, a remote pilot in command—",
+      "(a) Must use a small unmanned aircraft that—",
+      "(1) Is eligible for Category 3 operations pursuant to § 107.130(a);",
+      "(2) Is listed on an FAA-accepted declaration of compliance as eligible for Category 3 operations in accordance with § 107.160; and",
+      "(3) Is labeled as eligible for Category 3 operations in accordance with § 107.130(b)(1);",
+      "(b) Must not operate the small unmanned aircraft over open-air assemblies of human beings; and",
+      "(c) May only operate the small unmanned aircraft above any human being if operation meets one of the following conditions:",
+      "(1) The operation is within or over a closed- or restricted-access site and all human beings located within the closed- or restricted-access site must be on notice that a small unmanned aircraft may fly over them; or",
+      "(2) The small unmanned aircraft does not maintain sustained flight over any human being unless that human being is—",
+      "(i) Directly participating in the operation of the small unmanned aircraft; or",
+      "(ii) Located under a covered structure or inside a stationary vehicle that can provide reasonable protection from a falling small unmanned aircraft."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.130",
+     "heading": "Category 3 operations: Eligibility of small unmanned aircraft and other applicant requirements",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.130",
+     "paragraphs": [
+      "(a) To be eligible for use in Category 3 operations, the small unmanned aircraft must be designed, produced, or modified such that it—",
+      "(1) Will not cause injury to a human being that is equivalent to or greater than the severity of the injury caused by a transfer of 25 foot-pounds of kinetic energy upon impact from a rigid object;",
+      "(2) Does not contain any exposed rotating parts that would lacerate human skin upon impact with a human being; and",
+      "(3) Does not contain any safety defects.",
+      "(b) The applicant for a declaration of compliance for a small unmanned aircraft that is eligible for use in Category 3 operations in accordance with paragraph (a) of this section, must meet all of the following requirements for the applicant's small unmanned aircraft to be used in Category 3 operations:",
+      "(1) Display a label on the small unmanned aircraft indicating eligibility to conduct Category 3 operations. The label must be in English and be legible, prominent, and permanently affixed to the small unmanned aircraft.",
+      "(2) Have remote pilot operating instructions that apply to the operation of the small unmanned aircraft system. The applicant for a declaration of compliance must make available these instructions upon sale or transfer of the aircraft or use of the aircraft by someone other than the applicant who submitted a declaration of compliance pursuant to § 107.160. Such instructions must address, at a minimum—",
+      "(i) A system description that includes the required small unmanned aircraft system components, any system limitations, and the declared category or categories of operation;",
+      "(ii) Modifications that will not change the ability of the small unmanned aircraft system to meet the requirements for the category or categories of operation the small unmanned aircraft system is eligible to conduct; and",
+      "(iii) Instructions for how to verify and change the mode or configuration of the small unmanned aircraft system, if they are variable.",
+      "(3) Maintain a product support and notification process. The applicant for a declaration of compliance must maintain product support and notification procedures to notify the public and the FAA of—",
+      "(i) Any defect or condition that causes the small unmanned aircraft to no longer meet the requirements of this subpart; and",
+      "(ii) Any identified safety defect that causes the small unmanned aircraft to exceed a low probability of fatality."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.135",
+     "heading": "Labeling by remote pilot in command for Category 2 and 3 operations",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.135",
+     "paragraphs": [
+      "If a Category 2 or Category 3 label affixed to a small unmanned aircraft is damaged, destroyed, or missing, a remote pilot in command must label the aircraft in English such that the label is legible, prominent, and will remain on the small unmanned aircraft for the duration of the operation before conducting operations over human beings. The label must correctly identify the category or categories of operation over human beings that the small unmanned aircraft is qualified to conduct in accordance with this subpart."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.140",
+     "heading": "Category 4 operations",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.140",
+     "paragraphs": [
+      "(a) Remote pilot in command requirements. To conduct Category 4 operations—",
+      "(1) A remote pilot in command—",
+      "(i) Must use a small unmanned aircraft that is eligible for Category 4 operations pursuant to paragraph (b) of this section; and",
+      "(ii) Must operate the small unmanned aircraft in accordance with all operating limitations that apply to the small unmanned aircraft, as specified by the Administrator.",
+      "(2) No remote pilot in command may operate a small unmanned aircraft in sustained flight over open-air assemblies of human beings unless the operation meets the requirements of either § 89.110 or § 89.115(a) of this chapter.",
+      "(b) Small unmanned aircraft requirements for Category 4. To be eligible to operate over human beings under this section, the small unmanned aircraft must—",
+      "(1) Have an airworthiness certificate issued under part 21 of this chapter.",
+      "(2) Be operated in accordance with the operating limitations specified in the approved Flight Manual or as otherwise specified by the Administrator. The operating limitations must not prohibit operations over human beings.",
+      "(3) Have maintenance, preventive maintenance, alterations, or inspections performed in accordance with paragraph (c)(1) of this section.",
+      "(c) Maintenance requirements for Category 4. The owner must (unless the owner enters into an agreement with an operator to meet the requirements of this paragraph (c), then the operator must) meet the requirements of this paragraph (c):",
+      "(1) Ensure the person performing any maintenance, preventive maintenance, alterations, or inspections:",
+      "(i) Uses the methods, techniques, and practices prescribed in the manufacturer's current maintenance manual or Instructions for Continued Airworthiness that are acceptable to the Administrator, or other methods, techniques, and practices acceptable to the Administrator;",
+      "(ii) Has the knowledge, skill, and appropriate equipment to perform the work;",
+      "(iii) Performs the maintenance, preventive maintenance, or alterations on the small unmanned aircraft in a manner using the methods, techniques, and practices prescribed in the manufacturer's current maintenance manual or Instructions for Continued Airworthiness prepared by its manufacturer, or other methods, techniques, and practices acceptable to the Administrator;",
+      "(iv) Inspects the small unmanned aircraft in accordance with the manufacturer's instructions or other instructions acceptable to the Administrator; and",
+      "(v) Performs the maintenance, preventive maintenance, or alterations using parts of such a quality that the condition of the aircraft will be at least equal to its original or properly altered condition.",
+      "(2) Maintain all records of maintenance, preventive maintenance, and alterations performed on the aircraft and ensure the records are documented in a manner acceptable to the Administrator. The records must contain the description of the work performed, the date the work was completed, and the name of the person who performed the work.",
+      "(3) Maintain all records containing—",
+      "(i) The status of life-limited parts that are installed on, or part of, the small unmanned aircraft;",
+      "(ii) The inspection status of the aircraft; and",
+      "(iii) The status of applicable airworthiness directives including the method of compliance, the airworthiness directive number, and revision date. If the airworthiness directive involves recurring action, the record must contain the time and date of the next required action.",
+      "(4) Retain the records required under paragraphs (c)(2) and (3) of this section, as follows:",
+      "(i) The records documenting maintenance, preventive maintenance, or alterations performed must be retained for 1 year from when the work is completed or until the maintenance is repeated or superseded by other work.",
+      "(ii) The records documenting the status of life-limited parts, compliance with airworthiness directives, and inspection status of the small unmanned aircraft must be retained and transferred with the aircraft upon change in ownership.",
+      "(5) Ensure all records under paragraphs (c)(2) and (3) of this section are available for inspection upon request from the Administrator or any authorized representative of the National Transportation Safety Board (NTSB).",
+      "(d) Compliance with parts 43 and 91 of this chapter. Compliance with part 43 and part 91, subpart E, of this chapter fulfills the requirements in paragraphs (b)(3) and (c) of this section."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.145",
+     "heading": "Operations over moving vehicles",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.145",
+     "paragraphs": [
+      "No person may operate a small unmanned aircraft over a human being located inside a moving vehicle unless the following conditions are met:",
+      "(a) The operation occurs in accordance with § 107.110 for Category 1 operations; § 107.115 for Category 2 operations; § 107.125 for Category 3 operations; or § 107.140 for Category 4 operations.",
+      "(b) For an operation under Category 1, Category 2, or Category 3, the small unmanned aircraft, throughout the operation—",
+      "(1) Must remain within or over a closed- or restricted-access site, and all human beings located inside a moving vehicle within the closed- or restricted-access site must be on notice that a small unmanned aircraft may fly over them; or",
+      "(2) Must not maintain sustained flight over moving vehicles.",
+      "(c) For a Category 4 operation, the small unmanned aircraft must—",
+      "(1) Have an airworthiness certificate issued under part 21 of this chapter.",
+      "(2) Be operated in accordance with the operating limitations specified in the approved Flight Manual or as otherwise specified by the Administrator. The operating limitations must not prohibit operations over human beings located inside moving vehicles."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.150",
+     "heading": "Variable mode and variable configuration of small unmanned aircraft systems",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.150",
+     "paragraphs": [
+      "A small unmanned aircraft system may be eligible for one or more categories of operation over human beings under this subpart, as long as a remote pilot in command cannot inadvertently switch between modes or configurations."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.155",
+     "heading": "Means of compliance",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.155",
+     "paragraphs": [
+      "(a) Establishment of compliance. To meet the requirements of § 107.120(a) for operations in Category 2, or the requirements of § 107.130(a) for operations in Category 3, the means of compliance must consist of test, analysis, or inspection.",
+      "(b) Required information. An applicant requesting FAA acceptance of a means of compliance must submit the following information to the FAA in a manner specified by the Administrator:",
+      "(1) Procedures. Detailed description of the means of compliance, including applicable test, analysis, or inspection procedures to demonstrate how the small unmanned aircraft meets the requirements of § 107.120(a) for operations in Category 2 or the requirements of § 107.130(a) for operations in Category 3. The description should include conditions, environments, and methods, as applicable.",
+      "(2) Compliance explanation. Explanation of how application of the means of compliance fulfills the requirements of § 107.120(a) for operations in Category 2 or the requirements of § 107.130(a) for operations in Category 3.",
+      "(c) FAA acceptance. If the FAA determines the applicant has demonstrated compliance with paragraphs (a) and (b) of this section, it will notify the applicant that it has accepted the means of compliance.",
+      "(d) Rescission. (1) A means of compliance is subject to ongoing review by the Administrator. The Administrator may rescind its acceptance of a means of compliance if the Administrator determines that a means of compliance does not meet any or all of the requirements of this subpart.",
+      "(2) The Administrator will publish a notice of rescission in the Federal Register.",
+      "(e) Inapplicability of part 13, subpart D, of this chapter. Part 13, subpart D, of this chapter does not apply to the procedures of paragraph (a) of this section."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.160",
+     "heading": "Declaration of compliance",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.160",
+     "paragraphs": [
+      "(a) Required information. In order for an applicant to declare a small unmanned aircraft is compliant with the requirements of this subpart for Category 2 or Category 3 operations, an applicant must submit a declaration of compliance for acceptance by the FAA, in a manner specified by the Administrator, that includes the following information:",
+      "(1) Applicant's name;",
+      "(2) Applicant's physical address;",
+      "(3) Applicant's email address;",
+      "(4) The small unmanned aircraft make and model name, and series, if applicable;",
+      "(5) The small unmanned aircraft serial number or range of serial numbers that are the subject of the declaration of compliance;",
+      "(6) Whether the declaration of compliance is an initial declaration or an amended declaration;",
+      "(7) If the declaration of compliance is an amended declaration, the reason for the re-submittal;",
+      "(8) The accepted means of compliance the applicant used to fulfill requirements of § 107.120(a) or § 107.130(a) or both;",
+      "(9) A declaration that the applicant—",
+      "(i) Has demonstrated that the small unmanned aircraft, or specific configurations of that aircraft, satisfies § 107.120(a) or § 107.130(a) or both, through the accepted means of compliance identified in paragraph (a)(8) of this section;",
+      "(ii) Has verified that the unmanned aircraft does not contain any safety defects;",
+      "(iii) Has satisfied § 107.120(b)(3) or § 107.130(b)(3), or both; and",
+      "(iv) Will, upon request, allow the Administrator to inspect its facilities, technical data, and any manufactured small unmanned aircraft and witness any tests necessary to determine compliance with this subpart; and",
+      "(10) Other information as required by the Administrator.",
+      "(b) FAA acceptance. If the FAA determines the applicant has demonstrated compliance with the requirements of this subpart, it will notify the applicant that it has accepted the declaration of compliance.",
+      "(c) Notification of a safety issue. Prior to initiating rescission proceedings pursuant to paragraphs (d)(1) through (3) of this section, the FAA will notify the applicant if a safety issue has been identified for the declaration of compliance.",
+      "(d) Rescission. (1) No person may operate a small unmanned aircraft identified on a declaration of compliance that the FAA has rescinded pursuant to this subpart while that declaration of compliance is rescinded.",
+      "(2) The FAA may rescind a declaration of compliance if any of the following conditions occur:",
+      "(i) A small unmanned aircraft for which a declaration of compliance was accepted no longer complies with § 107.120(a) or § 107.130(a);",
+      "(ii) The FAA finds a declaration of compliance is in violation of § 107.5(a); or",
+      "(iii) The Administrator determines an emergency exists related to safety in accordance with the authority in 49 U.S.C. 46105.",
+      "(3) If a safety issue identified under paragraph (c) of this section has not been resolved, the FAA may rescind the declaration of compliance as follows:",
+      "(i) The FAA will issue a notice proposing to rescind the declaration of compliance. The notice will set forth the Agency's basis for the proposed rescission and provide the holder of the declaration of compliance with 30 calendar days from the date of issuance of the proposed notice to submit evidentiary information to refute the proposed notice.",
+      "(ii) The holder of the declaration of compliance must submit information demonstrating how the small unmanned aircraft meets the requirements of this subpart within 30 calendar days from the date of issuance of the proposed notice.",
+      "(iii) If the FAA does not receive the information required by paragraph (d)(3)(ii) of this section within 30 calendar days from the date of the issuance of the proposed notice, the FAA will issue a notice rescinding the declaration of compliance.",
+      "(4) If the Administrator determines that an emergency exists in accordance with paragraph (d)(2)(iii) of this section, the FAA will exercise its authority under 49 U.S.C. 46105(c) to issue an order rescinding a declaration of compliance without initiating the process in paragraph (d)(3) of this section.",
+      "(e) Petition to reconsider the rescission of a declaration of compliance. A person subject to an order of rescission under paragraph (d)(3) of this section may petition the FAA to reconsider the rescission of a declaration of compliance by submitting a request to the FAA in a manner specified by the Administrator within 60 days of the date of issuance of the rescission.",
+      "(1) A petition to reconsider the rescission of a declaration of compliance must demonstrate at least one of the following:",
+      "(i) A material fact that was not present in the original response to the notification of the safety issue and an explanation for why it was not present in the original response;",
+      "(ii) The FAA made a material factual error in the decision to rescind the declaration of compliance; or",
+      "(iii) The FAA did not correctly interpret a law, regulation, or precedent.",
+      "(2) Upon consideration of the information submitted under paragraph (e)(1) of this section, the FAA will issue a notice either affirming the rescission or withdrawing the rescission.",
+      "(f) Inapplicability of part 13, subpart D, of this chapter. Part 13, subpart D, of this chapter does not apply to the procedures of paragraphs (d) and (e) of this section."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.165",
+     "heading": "Record retention",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.165",
+     "paragraphs": [
+      "(a) A person who submits a declaration of compliance under this subpart must retain and make available to the Administrator, upon request, the information described in paragraph (a)(1) of this section for the period of time described in paragraph (a)(2) of this section.",
+      "(1) All supporting information used to demonstrate the small unmanned aircraft meets the requirements of §§ 107.120(a), for operations in Category 2, and 107.130(a), for operations in Category 3.",
+      "(2) The following time periods apply:",
+      "(i) If the person who submits a declaration of compliance produces a small unmanned aircraft, that person must retain the information described in paragraph (a)(1) of this section for two years after the cessation of production of the small unmanned aircraft system for which the person declared compliance.",
+      "(ii) If the person who submits a declaration of compliance designs or modifies a small unmanned aircraft, that person must retain the information described in paragraph (a)(1) of this section for two years after the person submitted the declaration of compliance.",
+      "(b) A person who submits a means of compliance under this subpart must retain and make available to the Administrator, upon request, and for as long as the means of compliance remains accepted, the detailed description of the means of compliance and justification showing how the means of compliance meets the requirements of §§ 107.120(a), for operations in Category 2, and 107.130(a), for operations in Category 3."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.200",
+     "heading": "Waiver policy and requirements",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.200",
+     "paragraphs": [
+      "(a) The Administrator may issue a certificate of waiver authorizing a deviation from any regulation specified in § 107.205 if the Administrator finds that a proposed small UAS operation can safely be conducted under the terms of that certificate of waiver.",
+      "(b) A request for a certificate of waiver must contain a complete description of the proposed operation and justification that establishes that the operation can safely be conducted under the terms of a certificate of waiver.",
+      "(c) The Administrator may prescribe additional limitations that the Administrator considers necessary.",
+      "(d) A person who receives a certificate of waiver issued under this section:",
+      "(1) May deviate from the regulations of this part to the extent specified in the certificate of waiver; and",
+      "(2) Must comply with any conditions or limitations that are specified in the certificate of waiver."
+     ]
+    },
+    {
+     "citation": "14 CFR 107.205",
+     "heading": "List of regulations subject to waiver",
+     "url": "https://www.ecfr.gov/current/title-14/section-107.205",
+     "paragraphs": [
+      "A certificate of waiver issued pursuant to § 107.200 may authorize a deviation from the following regulations of this part:",
+      "(a) Section 107.25—Operation from a moving vehicle or aircraft. However, no waiver of this provision will be issued to allow the carriage of property of another by aircraft for compensation or hire.",
+      "(b) Section 107.29(a)(2) and (b)—Anti-collision light required for operations at night and during periods of civil twilight.",
+      "(c) Section 107.31—Visual line of sight aircraft operation. However, no waiver of this provision will be issued to allow the carriage of property of another by aircraft for compensation or hire.",
+      "(d) Section 107.33—Visual observer.",
+      "(e) Section 107.35—Operation of multiple small unmanned aircraft systems.",
+      "(f) Section 107.37(a)—Yielding the right of way.",
+      "(g) Section 107.39—Operation over people.",
+      "(h) Section 107.41—Operation in certain airspace.",
+      "(i) Section 107.51—Operating limitations for small unmanned aircraft.",
+      "(j) Section 107.145—Operations over moving vehicles."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "National parks",
+   "citation": "36 CFR Part 2",
+   "url": "https://www.ecfr.gov/current/title-36/part-2",
+   "as_of": "2026-12-28",
+   "sections": [
+    {
+     "citation": "36 CFR 2.1",
+     "heading": "Preservation of natural, cultural and archeological resources",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.1",
+     "paragraphs": [
+      "(a) Except as otherwise provided in this chapter, the following is prohibited:",
+      "(1) Possessing, destroying, injuring, defacing, removing, digging, or disturbing from its natural state:",
+      "(i) Living or dead wildlife or fish, or the parts or products thereof, such as antlers or nests.",
+      "(ii) Plants or the parts or products thereof.",
+      "(iii) Nonfossilized and fossilized paleontological specimens, cultural or archeological resources, or the parts thereof.",
+      "(iv) A mineral resource or cave formation or the parts thereof.",
+      "(2) Introducing wildlife, fish or plants, including their reproductive bodies, into a park area ecosystem.",
+      "(3) Tossing, throwing or rolling rocks or other items inside caves or caverns, into valleys, canyons, or caverns, down hillsides or mountainsides, or into thermal features.",
+      "(4) Using or possessing wood gathered from within the park area: Provided, however, That the superintendent may designate areas where dead wood on the ground may be collected for use as fuel for campfires within the park area.",
+      "(5) Walking on, climbing, entering, ascending, descending, or traversing an archeological or cultural resource, monument, or statue, except in designated areas and under conditions established by the superintendent.",
+      "(6) Possessing, destroying, injuring, defacing, removing, digging, or disturbing a structure or its furnishing or fixtures, or other cultural or archeological resources.",
+      "(7) Possessing or using a mineral or metal detector, magnetometer, side scan sonar, other metal detecting device, or subbottom profiler.",
+      "This paragraph does not apply to:",
+      "(i) A device broken down and stored or packed to prevent its use while in park areas.",
+      "(ii) Electronic equipment used primarily for the navigation and safe operation of boats and aircraft.",
+      "(iii) Mineral or metal detectors, magnetometers, or subbottom profilers used for authorized scientific, mining, or administrative activities.",
+      "(b) The superintendent may restrict hiking or pedestrian use to a designated trail or walkway system pursuant to §§ 1.5 and 1.7. Leaving a trail or walkway to shortcut between portions of the same trail or walkway, or to shortcut to an adjacent trail or walkway in violation of designated restrictions is prohibited.",
+      "(c)(1) The superintendent may designate certain fruits, berries, nuts, or unoccupied seashells which may be gathered by hand for personal use or consumption upon a written determination that the gathering or consumption will not adversely affect park wildlife, the reproductive potential of a plant species, or otherwise adversely affect park resources.",
+      "(2) The superintendent may:",
+      "(i) Limit the size and quantity of the natural products that may be gathered or possessed for this purpose; or",
+      "(ii) Limit the location where natural products may be gathered; or",
+      "(iii) Restrict the possession and consumption of natural products to the park area.",
+      "(3) The following are prohibited:",
+      "(i) Gathering or possessing undesignated natural products.",
+      "(ii) Gathering or possessing natural products in violation of the size or quantity limits designated by the superintendent.",
+      "(iii) Unauthorized removal of natural products from the park area.",
+      "(iv) Gathering natural products outside of designated areas.",
+      "(v) Sale or commercial use of natural products.",
+      "(d) This section shall not be construed as authorizing the taking, use, or possession of fish, wildlife, or plants for ceremonial or religious purposes, except for the gathering and removal of plants or plant parts by enrolled members of an Indian tribe in accordance with § 2.6, or where specifically authorized by federal statutory law, treaty, or in accordance with § 2.2 or § 2.3."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.2",
+     "heading": "Wildlife protection",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.2",
+     "paragraphs": [
+      "(a) The following are prohibited:",
+      "(1) The taking of wildlife, except by authorized hunting and trapping activities conducted in accordance with paragraph (b) of this section.",
+      "(2) The feeding, touching, teasing, frightening or intentional disturbing of wildlife nesting, breeding or other activities.",
+      "(3) Possessing unlawfully taken wildlife or portions thereof.",
+      "(b) Hunting and trapping. (1) Hunting shall be allowed in park areas where such activity is specifically mandated by Federal statutory law.",
+      "(2) Hunting may be allowed in park areas where such activity is specifically authorized as a discretionary activity under Federal statutory law if the superintendent determines that such activity is consistent with public safety and enjoyment, and sound resource management principles. Such hunting shall be allowed pursuant to special regulations.",
+      "(3) Trapping shall be allowed in park areas where such activity is specifically mandated by Federal statutory law.",
+      "(4) Where hunting or trapping or both are authorized, such activities shall be conducted in accordance with Federal law and the laws of the State within whose exterior boundaries a park area or a portion thereof is located. Nonconflicting State laws are adopted as a part of these regulations.",
+      "(c) Except in emergencies or in areas under the exclusive jurisdiction of the United States, the superintendent shall consult with appropriate State agencies before invoking the authority of § 1.5 for the purpose of restricting hunting and trapping or closing park areas to the taking of wildlife where such activities are mandated or authorized by Federal statutory law.",
+      "(d) The superintendent may establish conditions and procedures for transporting lawfully taken wildlife through the park area. Violation of these conditions and procedures is prohibited.",
+      "(e) The Superintendent may designate all or portions of a park area as closed to the viewing of wildlife with an artificial light. Use of an artificial light for purposes of viewing wildlife in closed areas is prohibited.",
+      "(f) Authorized persons may check hunting and trapping licenses and permits; inspect weapons, traps and hunting and trapping gear for compliance with equipment restrictions; and inspect wildlife that has been taken for compliance with species, size and other taking restrictions.",
+      "(g) The regulations contained in this section apply, regardless of land ownership, on all lands and waters within a park area that are under the legislative jurisdiction of the United States."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.3",
+     "heading": "Fishing",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.3",
+     "paragraphs": [
+      "(a) Except in designated areas or as provided in this section, fishing shall be in accordance with the laws and regulations of the State within whose exterior boundaries a park area or portion thereof is located. Nonconflicting State laws are adopted as a part of these regulations.",
+      "(b) State fishing licenses are not required in Big Bend, Crater Lake, Denali, Glacier, Isle Royale (inland waters only), Mammoth Cave, Mount Rainer, Olympic and Yellowstone National Parks.",
+      "(c) Except in emergencies or in areas under the exclusive jurisdiction of the United States, the superintendent shall consult with appropriate State agencies before invoking the authority of § 1.5 for the purpose of restricting or closing park areas to the taking of fish.",
+      "(d) The following are prohibited:",
+      "(1) Fishing in fresh waters in any manner other than by hook and line, with the rod or line being closely attended.",
+      "(2) Possessing or using as bait for fishing in fresh waters, live or dead minnows or other bait fish, amphibians, nonpreserved fish eggs or fish roe, except in designated waters. Waters which may be so designated shall be limited to those where non-native species are already established, scientific data indicate that the introduction of additional numbers or types of non-native species would not impact populations of native species adversely, and park management plans do not call for elimination of non-native species.",
+      "(3) Chumming or placing preserved or fresh fish eggs, fish roe, food, fish parts, chemicals, or other foreign substances in fresh waters for the purpose of feeding or attracting fish in order that they may be taken.",
+      "(4) Commercial fishing, except where specifically authorized by Federal statutory law.",
+      "(5) Fishing by the use of drugs, poisons, explosives, or electricity.",
+      "(6) Digging for bait, except in privately owned lands.",
+      "(7) Failing to return carefully and immediately to the water from which it was taken a fish that does not meet size or species restrictions or that the person chooses not to keep. Fish so released shall not be included in the catch or possession limit: Provided, That at the time of catching the person did not possess the legal limit of fish.",
+      "(8) Fishing from motor road bridges, from or within 200 feet of a public raft or float designated for water sports, or within the limits of locations designated as swimming beaches, surfing areas, or public boat docks, except in designated areas.",
+      "(e) Except as otherwise designated, fishing with a net, spear, or weapon in the salt waters of park areas shall be in accordance with State law.",
+      "(f) Authorized persons may check fishing licenses and permits; inspect creels, tackle and fishing gear for compliance with equipment restrictions; and inspect fish that have been taken for compliance with species, size and other taking restrictions.",
+      "(g) The regulations contained in this section apply, regardless of land ownership, on all lands and waters within a park area that are under the legislative jurisdiction of the United States."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.4",
+     "heading": "Weapons, traps and nets",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.4",
+     "paragraphs": [
+      "(a) None of the provisions in this section or any regulation in this chapter may be enforced to prohibit an individual from possessing a firearm, including an assembled or functional firearm, in any National Park System unit if:",
+      "(1) The individual is not otherwise prohibited by law from possessing the firearm; and",
+      "(2) The possession of the firearm is in compliance with the law of the State in which the National Park System unit is located.",
+      "(b)(1) Except as otherwise provided in this section and parts 7 (special regulations) and 13 (Alaska regulations), the following are prohibited:",
+      "(i) Possessing a weapon, trap or net",
+      "(ii) Carrying a weapon, trap or net",
+      "(iii) Using a weapon, trap or net",
+      "(2) Weapons, traps or nets may be carried, possessed or used:",
+      "(i) At designated times and locations in park areas where:",
+      "(A) The taking of wildlife is authorized by law in accordance with § 2.2 of this chapter;",
+      "(B) The taking of fish is authorized by law in accordance with § 2.3 of this part.",
+      "(ii) When used for target practice at designated times and at facilities or locations designed and constructed specifically for this purpose and designated pursuant to special regulations.",
+      "(iii) Within a residential dwelling. For purposes of this subparagraph only, the term “residential dwelling” means a fixed housing structure which is either the principal residence of its occupants, or is occupied on a regular and recurring basis by its occupants as an alternate residence or vacation home.",
+      "(3)(i) Traps, nets and unloaded weapons may be possessed within a temporary lodging or mechanical mode of conveyance when such implements are rendered temporarily inoperable or are packed, cased or stored in a manner that will prevent their ready use.",
+      "(ii) An individual may carry or possess an unloaded bow or crossbow when accessing otherwise inaccessible lands or waters contiguous to a park area when other means of access are otherwise impracticable or impossible if:",
+      "(A) The individual is not otherwise prohibited by law from possessing the bow or crossbow; and",
+      "(B) The possession of the bow or crossbow is in compliance with the law of the State in which the park area is located.",
+      "(c) Carrying or possessing a loaded weapon in a motor vehicle, vessel or other mode of transportation is prohibited, except that carrying or possessing a loaded weapon in a vessel is allowed when such vessel is not being propelled by machinery and is used as a shooting platform in accordance with Federal and State law.",
+      "(d) The use of a weapon, trap or net in a manner that endangers persons or property is prohibited.",
+      "(e) The superintendent may issue a permit to carry or possess a weapon that is not otherwise authorized, a trap, or a net under the following circumstances:",
+      "(1) When necessary to support research activities conducted in accordance with § 2.5.",
+      "(2) To carry firearms for persons in charge of pack trains or saddle horses for emergency use.",
+      "(3) For employees, agents or cooperating officials in the performance of their official duties.",
+      "(4) To provide access to otherwise inaccessible lands or waters contiguous to a park area when other means of access are otherwise impracticable or impossible.",
+      "Violation of the terms and conditions of a permit issued pursuant to this paragraph is prohibited and may result in the suspension or revocation of the permit.",
+      "(f) Authorized Federal, State and local law enforcement officers may carry firearms in the performance of their official duties.",
+      "(g) The carrying or possessing of a weapon, trap or net in violation of applicable Federal and State laws is prohibited.",
+      "(h) The regulations contained in this section apply, regardless of land ownership, on all lands and waters within a park area that are under the legislative jurisdiction of the United States."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.5",
+     "heading": "Research specimens",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.5",
+     "paragraphs": [
+      "(a) Taking plants, fish, wildlife, rocks or minerals except in accordance with other regulations of this chapter or pursuant to the terms and conditions of a specimen collection permit, is prohibited.",
+      "(b) A specimen collection permit may be issued only to an official representative of a reputable scientific or educational institution or a State or Federal agency for the purpose of research, baseline inventories, monitoring, impact analysis, group study, or museum display when the superintendent determines that the collection is necessary to the stated scientific or resource management goals of the institution or agency and that all applicable Federal and State permits have been acquired, and that the intended use of the specimens and their final disposal is in accordance with applicable law and Federal administrative policies. A permit shall not be issued if removal of the specimen would result in damage to other natural or cultural resources, affect adversely environmental or scenic values, or if the specimen is readily available outside of the park area.",
+      "(c) A permit to take an endangered or threatened species listed pursuant to the Endangered Species Act, or similarly identified by the States, shall not be issued unless the species cannot be obtained outside of the park area and the primary purpose of the collection is to enhance the protection or management of the species.",
+      "(d) In park areas where the enabling legislation authorizes the killing of wildlife, a permit which authorizes the killing of plants, fish or wildlife may be issued only when the superintendent approves a written research proposal and determines that the collection will benefit science or has the potential for improving the management and protection of park resources.",
+      "(e) In park areas where enabling legislation does not expressly prohibit the killing of wildlife, a permit authorizing the killing of plants, fish or wildlife may be issued only when the superintendent approves a written research proposal and determines that the collection will not result in the derogation of the values or purposes for which the park area was established and has the potential for conserving and perpetuating the species subject to collection.",
+      "(f) In park areas where the enabling legislation prohibits the killing of wildlife, issuance of a collecting permit for wildlife or fish or plants, is prohibited.",
+      "(g) Specimen collection permits shall contain the following conditions:",
+      "(1) Specimens placed in displays or collections will bear official National Park Service museum labels and their catalog numbers will be registered in the National Park Service National Catalog.",
+      "(2) Specimens and data derived from consumed specimens will be made available to the public and reports and publications resulting from a research specimen collection permit shall be filed with the superintendent.",
+      "(h) Violation of the terms and conditions of a permit issued in accordance with this section is prohibited and may result in the suspension or revocation of the permit."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.6",
+     "heading": "Gathering of plants or plant parts by federally recognized Indian tribes",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.6",
+     "paragraphs": [
+      "(a) What terms do I need to know? The following definitions apply only to this section.",
+      "Indian tribe means an American Indian or Alaska Native tribe, band, nation, pueblo, village, or community that the Secretary of the Interior acknowledges to exist as an Indian tribe under the Federally Recognized Tribe List Act of 1994, 25 U.S.C. 479a.",
+      "Plants or plant parts means vascular plants or parts of vascular plants. No other types of plants may be gathered or removed under this section.",
+      "Traditional association means a longstanding relationship of historical or cultural significance between an Indian tribe and a park area predating the establishment of the park area.",
+      "Traditional gathering means the method of gathering plants or plant parts by hand or hand tools only. Traditional gathering does not include the use of tools or machinery powered by electricity, fossil fuels, or any other source of power except human power.",
+      "Traditional purpose means a customary activity or practice that is rooted in the history of an Indian tribe and is important to the continuation of that tribe's distinct culture.",
+      "Tribal official means an elected or duly appointed official of the federally recognized government of an Indian tribe authorized to act on behalf of the tribe with respect to the subject matter of this regulation.",
+      "(b) How may the Superintendent authorize traditional gathering and removal? After receiving a request from an Indian tribe to gather plants or plant parts within a park area, the Superintendent may enter into an agreement with the tribe to authorize the traditional gathering and removal of plants or plant parts for traditional purposes. The agreement will describe the terms and conditions under which the Superintendent may issue a gathering permit to the tribe under § 1.6 of this chapter. The permit will designate the enrolled tribal members who are authorized to gather and remove plants or plant parts within the park area.",
+      "(c) How must a tribe request to enter into an agreement? (1) A tribal official must submit to the Superintendent a written request to enter into an agreement under this section that contains the following:",
+      "(i) A description of the Indian tribe's traditional association to the park area;",
+      "(ii) A description of the traditional purposes to which the traditional gathering activities will relate; and",
+      "(iii) A description of the traditional gathering and removal activities that the tribe is interested in conducting, including a list of the plants or plant parts that tribal members wish to gather and the methods by which those plants or plant parts will be gathered.",
+      "(2) Within 90 days after receiving a request that contains the information required by paragraph (c)(1) of this section, the Superintendent will initiate consultation with the requesting tribe in order to develop an agreement. If a Superintendent fails to initiate consultation within 90 days after receiving such a request, then the tribe may submit the request to the Regional Director. The Superintendent will also consult with any other tribe that has gathering rights in that park area under a treaty or federal statute or is party to a valid plant-gathering agreement with the NPS for that park area.",
+      "(d) What are the requirements for entering into agreements? Before entering into an agreement to allow gathering and removal, the Superintendent must:",
+      "(1) Determine, based on available information, including information provided by the tribe itself, that the tribe has a traditional association with the park area and is proposing to gather and remove plants or plant parts within the park area for a traditional purpose; and",
+      "(2) Comply with all applicable federal laws, including the National Environmental Policy Act of 1969, the National Historic Preservation Act, and the Endangered Species Act. The compliance for the National Environmental Policy Act of 1969 must consist of an environmental assessment and must conclude with a finding of no significant impact, which must also document the determinations required by paragraph (d)(1) of this section. The Superintendent may not enter into an agreement that will have a significant adverse impact on park area resources or values.",
+      "(e) When must the Superintendent deny a tribe's request to enter into a gathering agreement? The Superintendent must deny a tribe's request to enter into a gathering agreement if any of the requirements of paragraph (d) of this section are not satisfied.",
+      "(f) What must agreements contain and how will they be implemented? (1) An agreement to gather and remove plants or plant parts must contain the following:",
+      "(i) The name of the Indian tribe authorized to gather and remove plants and plant parts;",
+      "(ii) The basis for the tribe's eligibility under paragraphs (c)(1)(i) and (ii) of this section to enter into the agreement;",
+      "(iii) A description of the system to be used to administer traditional gathering and removal, including a clear means of identifying the enrolled tribal members who, under the permit, are designated by the Indian tribe to gather and remove;",
+      "(iv) A means for the tribal government to keep the NPS regularly informed of which enrolled tribal members are designated by the tribe to gather and remove;",
+      "(v) A description of the specific plants or plant parts that may be gathered and removed. The gathering agreement may not authorize the gathering of any species listed as threatened or endangered under the Endangered Species Act;",
+      "(vi) Specification of the size and quantity of the plants or plant parts that may be gathered and removed;",
+      "(vii) Identification of the times and locations at which the plants or plant parts may be gathered and removed;",
+      "(viii) A statement that plants or plant parts may be gathered only by traditional gathering methods, i.e., only by hand or hand tools;",
+      "(ix) A statement that the sale or commercial use of natural products (including plants or plant parts gathered under the agreement) is prohibited in the park area under § 2.1(c)(3)(v);",
+      "(x) Protocols for monitoring traditional gathering and removal activities and thresholds above which NPS and tribal management intervention will occur;",
+      "(xi) A requirement that the NPS and the tribe engage in periodic reviews of the status of traditional gathering activities under the agreement through consultation;",
+      "(xii) Operating protocols and additional remedies for non-compliance with the terms of the agreement beyond those provided in this section, including mitigation, restoration, and remediation;",
+      "(xiii) A requirement that a permit issued under the agreement identify the tribal members who are designated by the tribe to gather plants or plant parts under the permit;",
+      "(xiv) A list of key officials; and",
+      "(xv) Any additional terms or conditions that the parties may agree upon.",
+      "(2) Agreements will be implemented through a permit issued in accordance with § 1.6 of this chapter. Activities allowed by a permit must fall within the scope of activities agreed upon in the agreement.",
+      "(g) What concurrence must the Superintendent obtain? Before executing any gathering agreement, the Superintendent must obtain the written concurrence of the Regional Director.",
+      "(h) When may the Superintendent close areas to gathering and removal? (1) Notwithstanding the terms of any agreement or permit executed under this section, the Superintendent may close park areas, or portions thereof, to the traditional gathering and removal of plants or plant products for any of the following reasons:",
+      "(i) Maintenance of public health and safety;",
+      "(ii) Protection of environmental or scenic values;",
+      "(iii) Protection of natural or cultural resources;",
+      "(iv) Aid to scientific research;",
+      "(v) Implementation of management plans; or",
+      "(vi) Avoidance of conflict among visitor use activities.",
+      "(2) Closed areas may not be reopened to traditional gathering and removal until the reasons for the closure have been resolved.",
+      "(3) Except in emergency situations, the Superintendent will provide public notice of any closure under this section in accordance with § 1.7 of this chapter. The Superintendent will also provide written notice of the closure directly to any tribe that has an agreement to gather and remove plants or plant parts from the closed area.",
+      "(i) When may the Superintendent suspend or terminate an agreement or permit?",
+      "(1) The Superintendent may suspend or terminate a gathering agreement or implementing permit if the tribe or a tribal member violates any term or condition of the agreement or the permit.",
+      "(2) The Superintendent may suspend or terminate a gathering agreement or implementing permit if unanticipated or significant adverse impacts to park area resources or values occur.",
+      "(3) If a Superintendent suspends or terminates a gathering agreement or implementing permit, then the Superintendent must prepare a written determination justifying the action and must provide a copy of the determination to the tribe.",
+      "(4) Before terminating a gathering agreement or implementing permit, the Superintendent must obtain the written concurrence of the Regional Director.",
+      "(j) When is gathering prohibited? Gathering, possession, or removal from a park area of plants or plant parts (including for traditional purposes) is prohibited except where specifically authorized by:",
+      "(1) Federal statutory law;",
+      "(2) Treaty rights;",
+      "(3) Other regulations of this chapter; or",
+      "(4) An agreement and permit issued under this section.",
+      "(k) How may a tribe appeal a Superintendent's decision not to enter into a gathering agreement under this rule? If a Superintendent denies a tribe's request to enter into a gathering agreement, then the Superintendent will provide the tribe with a written decision setting forth the reasons for the denial. Within 60 days after receiving the Superintendent's written decision, the tribe may appeal, in writing, the Superintendent's decision to the Regional Director. The appeal should set forth the substantive factual or legal bases for the tribe's disagreement with the Superintendent's decision and any other information the tribe wishes the Regional Director to consider. Within 45 days after receiving the tribe's written appeal, the Regional Director will issue and send to the tribe a written decision that affirms, reverses, or modifies the Superintendent's decision. The Regional Director's appeal decision will constitute the final agency action on the matter. Appeals under this section constitute an administrative review and are not conducted as an adjudicative proceeding.",
+      "(l) Have the information collection requirements been approved? The Office of Management and Budget has reviewed and approved the information collection requirements in this section and assigned OMB Control No. 1024-0271. We will use this information to determine whether a traditional association and purpose can be documented in order to authorize traditional gathering. We may not conduct or sponsor and you are not required to respond to, a collection of information unless it displays a currently valid OMB control number. You may send comments on any aspect of this information collection to the Information Collection Clearance Officer, National Park Service, 12201 Sunrise Valley Drive (Mail Stop 242), Reston, VA 20192."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.10",
+     "heading": "Camping and food storage",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.10",
+     "paragraphs": [
+      "(a) The superintendent may require permits, designate sites or areas, and establish conditions for camping.",
+      "(b) The following are prohibited:",
+      "(1) Digging or leveling the ground at a campsite.",
+      "(2) Leaving camping equipment, site alterations, or refuse after departing from the campsite.",
+      "(3) Camping within 25 feet of a water hydrant or main road, or within 100 feet of a flowing stream, river or body of water, except as designated.",
+      "(4) Creating or sustaining unreasonable noise between the hours of 10:00 p.m. and 6:00 a.m., considering the nature and purpose of the actor's conduct, impact on park users, location, and other factors which would govern the conduct of a reasonably prudent person under the circumstances.",
+      "(5) The installation of permanent camping facilities.",
+      "(6) Displaying wildlife carcasses or other remains or parts thereof, except when taken pursuant to § 2.2.",
+      "(7) Connecting to a utility system, except as designated.",
+      "(8) Failing to obtain a permit, where required.",
+      "(9) Violating conditions which may be established by the superintendent.",
+      "(10) Camping outside of designated sites or areas.",
+      "(c) Violation of the terms and conditions of a permit issued in accordance with this section is prohibited and may result in the suspension or revocation of the permit.",
+      "(d) Food storage. The superintendent may designate all or a portion of a park area where food, lawfully taken fish or wildlife, garbage, and equipment used to cook or store food must be kept sealed in a vehicle, or in a camping unit that is constructed of solid, non-pliable material, or suspended at least 10 feet above the ground and 4 feet horizontally from a post, tree trunk, or other object, or shall be stored as otherwise designated. Violation of this restriction is prohibited. This restriction does not apply to food that is being transported, consumed, or prepared for consumption."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.11",
+     "heading": "Picnicking",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.11",
+     "paragraphs": [
+      "Picnicking is allowed, except in designated areas closed in accordance with § 1.5. The superintendent may establish conditions for picnicking in areas where picnicking is allowed. Picnicking in violation of established conditions is prohibited."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.12",
+     "heading": "Audio disturbances",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.12",
+     "paragraphs": [
+      "(a) The following are prohibited:",
+      "(1) Operating motorized equipment or machinery such as an electric generating plant, motor vehicle, motorized toy, or an audio device, such as a radio, television set, tape deck or musical instrument, in a manner: (i) That exceeds a noise level of 60 decibels measured on the A-weighted scale at 50 feet; or, if below that level, nevertheless; (ii) makes noise which is unreasonable, considering the nature and purpose of the actor's conduct, location, time of day or night, purpose for which the area was established, impact on park users, and other factors that would govern the conduct of a reasonably prudent person under the circumstances.",
+      "(2) In developed areas, operating a power saw, except pursuant to the terms and conditions of a permit.",
+      "(3) In nondeveloped areas, operating any type of portable motor or engine, or device powered by a portable motor or engine, except pursuant to the terms and conditions of a permit. This paragraph does not apply to vessels in areas where motor boating is allowed.",
+      "(4) Operating a public address system, except in connection with a public gathering or special event for which a permit has been issued pursuant to § 2.50 or § 2.51.",
+      "(b) Violation of the terms and conditions of a permit issued in accordance with section is prohibited and may result in the suspension or revocation of the permit."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.13",
+     "heading": "Fires",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.13",
+     "paragraphs": [
+      "(a) The following are prohibited:",
+      "(1) Lighting or maintaining a fire, except in designated areas or receptacles and under conditions that may be established by the superintendent.",
+      "(2) Using stoves or lanterns in violation of established restrictions.",
+      "(3) Lighting, tending, or using a fire, stove or lantern in a manner that threatens, causes damage to, or results in the burning of property, real property or park resources, or creates a public safety hazard.",
+      "(4) Leaving a fire unattended.",
+      "(5) Throwing or discarding lighted or smoldering material in a manner that threatens, causes damage to, or results in the burning of property or park resources, or creates a public safety hazard.",
+      "(b) Fires shall be extinguished upon termination of use and in accordance with such conditions as may be established by the superintendent. Violation of these conditions is prohibited.",
+      "(c) During periods of high fire danger, the superintendent may close all or a portion of a park area to the lighting or maintaining of a fire.",
+      "(d) The regulations contained in this section apply, regardless of land ownership, on all lands and waters within a park area that are under the legislative jurisdiction of the United States."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.14",
+     "heading": "Sanitation and refuse",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.14",
+     "paragraphs": [
+      "(a) The following are prohibited:",
+      "(1) Disposing of refuse in other than refuse receptacles.",
+      "(2) Using government refuse receptacles or other refuse facilities for dumping household, commercial, or industrial refuse, brought as such from private or municipal property, except in accordance with conditions established by the superintendent.",
+      "(3) Depositing refuse in the plumbing fixtures or vaults of a toilet facility.",
+      "(4) Draining refuse from a trailer or other vehicle, except in facilities provided for such purpose.",
+      "(5) Bathing, or washing food, clothing, dishes, or other property at public water outlets, fixtures or pools, except at those designated for such purpose.",
+      "(6) Polluting or contaminating park area waters or water courses.",
+      "(7) Disposing of fish remains on land, or in waters within 200 feet of boat docks or designated swimming beaches, or within developed areas, except as otherwise designated.",
+      "(8) In developed areas, the disposal of human body waste, except at designated locations or in fixtures provided for that purpose.",
+      "(9) In nondeveloped areas, the disposal of human body waste within 100 feet of a water source, high water mark of a body of water, or a campsite, or within sight of a trail, except as otherwise designated.",
+      "(b) The superintendent may establish conditions concerning the disposal, containerization, or carryout of human body waste. Violation of these conditions is prohibited."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.15",
+     "heading": "Pets",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.15",
+     "paragraphs": [
+      "(a) The following are prohibited:",
+      "(1) Possessing a pet in a public building, public transportation vehicle, or location designated as a swimming beach, or any structure or area closed to the possession of pets by the superintendent. This subparagraph shall not apply to guide dogs accompanying visually impaired persons or hearing ear dogs accompanying hearing-impaired persons.",
+      "(2) Failing to crate, cage, restrain on a leash which shall not exceed six feet in length, or otherwise physically confine a pet at all times.",
+      "(3) Leaving a pet unattended and tied to an object, except in designated areas or under conditions which may be established by the superintendent.",
+      "(4) Allowing a pet to make noise that is unreasonable considering location, time of day or night, impact on park users, and other relevant factors, or that frightens wildlife by barking, howling, or making other noise.",
+      "(5) Failing to comply with pet excrement disposal conditions which may be established by the superintendent.",
+      "(b) In park areas where hunting is allowed, dogs may be used in support of these activities in accordance with applicable Federal and State laws and in accordance with conditions which may be established by the superintendent.",
+      "(c) Pets or feral animals that are running-at-large and observed by an authorized person in the act of killing, injuring or molesting humans, livestock, or wildlife may be destroyed if necessary for public safety or protection of wildlife, livestock, or other park resources.",
+      "(d) Pets running-at-large may be impounded, and the owner may be charged reasonable fees for kennel or boarding costs, feed, veterinarian fees, transportation costs, and disposal. An impounded pet may be put up for adoption or otherwise disposed of after being held for 72 hours from the time the owner was notified of capture or 72 hours from the time of capture if the owner is unknown.",
+      "(e) Pets may be kept by residents of park areas consistent with the provisions of this section and in accordance with conditions which may be established by the superintendent. Violation of these conditions is prohibited.",
+      "(f) This section does not apply to dogs used by authorized Federal, State and local law enforcement officers in the performance of their official duties."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.16",
+     "heading": "Horses and pack animals",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.16",
+     "paragraphs": [
+      "The following are prohibited:",
+      "(a) The use of animals other than those designated as “pack animals” for purposes of transporting equipment.",
+      "(b) The use of horses or pack animals outside of trails, routes or areas designated for their use.",
+      "(c) The use of horses or pack animals on a park road, except: (1) Where such travel is necessary to cross to or from designated trails, or areas, or privately owned property, and no alternative trails or routes have been designated; or (2) when the road has been closed to motor vehicles.",
+      "(d) Free-trailing or loose-herding of horses or pack animals on trails, except as designated.",
+      "(e) Allowing horses or pack animals to proceed in excess of a slow walk when passing in the immediate vicinity of persons on foot or bicycle.",
+      "(f) Obstructing a trail, or making an unreasonable noise or gesture, considering the nature and purpose of the actor's conduct, and other factors that would govern the conduct of a reasonably prudent person, while horses or pack animals are passing.",
+      "(g) Violation of conditions which may be established by the superintendent concerning the use of horses or pack animals."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.17",
+     "heading": "Aircraft and air delivery",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.17",
+     "paragraphs": [
+      "(a) The following are prohibited:",
+      "(1) Operating or using aircraft on lands or waters other than at locations designated pursuant to special regulations.",
+      "(2) Where a water surface is designated pursuant to paragraph (a)(1) of this section, operating or using aircraft under power on the water within 500 feet of locations designated as swimming beaches, boat docks, piers, or ramps, except as otherwise designated.",
+      "(3) Delivering or retrieving a person or object by parachute, helicopter, or other airborne means, except in emergencies involving public safety or serious property loss, or pursuant to the terms and conditions of a permit.",
+      "(b) The provisions of this section, other than paragraph (c) of this section, shall not be applicable to official business of the Federal government, or emergency rescues in accordance with the directions of the superintendent, or to landings due to circumstances beyond the control of the operator.",
+      "(c)(1) Except as provided in paragraph (c)(3) of this section, the owners of a downed aircraft shall remove the aircraft and all component parts thereof in accordance with procedures established by the superintendent. In establishing removal procedures, the superintendent is authorized to: (i) Establish a reasonable date by which aircraft removal operations must be complete; (ii) determine times and means of access to and from the downed aircraft; and (iii) specify the manner or method of removal.",
+      "(2) Failure to comply with procedures and conditions established under paragraph (c)(1) of this section is prohibited.",
+      "(3) The superintendent may waive the requirements of paragraph (c)(1) of this section or prohibit the removal of downed aircraft, upon a determination that: (i) The removal of downed aircraft would constitute an unacceptable risk to human life; (ii) the removal of a downed aircraft would result in extensive resource damage; or (iii) the removal of a downed aircraft is impracticable or impossible.",
+      "(d) The use of aircraft shall be in accordance with regulations of the Federal Aviation Administration. Such regulations are adopted as a part of these regulations.",
+      "(e) The operation or use of hovercraft is prohibited.",
+      "(f) Violation of the terms and conditions of a permit issued in accordance with this section is prohibited and may result in the suspension or revocation of the permit."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.18",
+     "heading": "Snowmobiles",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.18",
+     "paragraphs": [
+      "(a) Notwithstanding the definition of vehicle set forth in § 1.4 of this chapter, the provisions of §§ 4.4, 4.12, 4.13, 4.14, 4.20, 4.21, 4.22 and 4.23 of this chapter apply to the operation of a snowmobile.",
+      "(b) Except as otherwise provided in this section, the laws of the State in which the exterior boundaries of a park area or a portion thereof is located shall govern equipment standards and the operation of snowmobiles. Nonconflicting State laws are adopted as a part of these regulations.",
+      "(c) The use of snowmobiles is prohibited, except on designated routes and water surfaces that are used by motor vehicles or motorboats during other seasons. Routes and water surfaces designated for snowmobile use shall be promulgated as special regulations. Snowmobiles are prohibited except where designated and only when their use is consistent with the park's natural, cultural, scenic and aesthetic values, safety considerations, park management objectives, and will not disturb wildlife or damage park resources.",
+      "(d) The following are prohibited:",
+      "(1) Operating a snowmobile that makes excessive noise. Excessive noise for snowmobiles manufactured after July 1, 1975 is a level of total snowmobile noise that exceeds 78 decibels measured on the A-weighted scale measured at 50 feet. Snowmobiles manufactured between July 1, 1973 and July 1, 1975 shall not register more than 82 decibels on the A-weighted scale at 50 feet. Snowmobiles manufactured prior to July 1, 1973 shall not register more than 86 decibels on the A-weighted scale at 50 feet. All decibel measurements shall be based on snowmobile operation at or near full throttle.",
+      "(2) Operating a snowmobile without a lighted white headlamp and red taillight from one half-hour after sunset to one half-hour before sunrise, or when persons and vehicles are not clearly visible for a distance of 500 feet.",
+      "(3) Operating a snowmobile that does not have brakes in good working order.",
+      "(4) Racing, or operating a snowmobile in excess of 45 mph, unless restricted in accordance with § 4.22 of this chapter or otherwise designated.",
+      "(e) Except where State law prescribes a different minimum age or qualification for the person providing direct supervision and accompaniment, the following are prohibited:",
+      "(1) The operation of a snowmobile by a person under 16 years of age unless accompanied and supervised within line of sight by a responsible person 21 years of age or older;",
+      "(2) The operation of a snowmobile by a person under 12 years of age, unless accompanied on the same machine by a responsible person 21 years of age or older; or",
+      "(3) The supervision by one person of the operation of snowmobiles by more than one person under 16 years of age."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.19",
+     "heading": "Winter activities",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.19",
+     "paragraphs": [
+      "(a) Skiing, snowshoeing, ice skating, sledding, innertubing, tobogganing and similar winter sports are prohibited on park roads and in parking areas open to motor vehicle traffic, except as otherwise designated.",
+      "(b) The towing of persons on skis, sleds, or other sliding devices by motor vehicle or snowmobile is prohibited, except in designated areas or routes. This paragraph shall not apply to sleds designed to be towed behind snowmobiles and joined to the snowmobile with a rigid hitching mechanism.",
+      "(c) Failure to abide by area designations or activity restrictions established under this section is prohibited."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.20",
+     "heading": "Skating, skateboards, and similar devices",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.20",
+     "paragraphs": [
+      "Using coasting devices is prohibited, except in designated areas."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.21",
+     "heading": "Smoking",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.21",
+     "paragraphs": [
+      "(a) The superintendent may designate a portion of a park area, or all or a portion of a building, structure or facility as closed to smoking when necessary to protect park resources, reduce the risk of fire, or prevent conflicts among visitor use activities. Smoking in an area or location so designated is prohibited.",
+      "(b) Smoking is prohibited within all caves and caverns."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.22",
+     "heading": "Property",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.22",
+     "paragraphs": [
+      "(a) The following are prohibited:",
+      "(1) Abandoning property.",
+      "(2) Leaving property unattended for longer than 24 hours, except in locations where longer time periods have been designated or in accordance with conditions established by the superintendent.",
+      "(3) Failing to turn in found property to the superintendent as soon as practicable.",
+      "(b) Impoundment of property. (1) Property determined to be left unattended in excess of an allowed period of time may be impounded by the superintendent.",
+      "(2) Unattended property that interferes with visitor safety, orderly management of the park area, or presents a threat to park resources may be impounded by the superintendent at any time.",
+      "(3) Found or impounded property shall be inventoried to determine ownership and safeguard personal property.",
+      "(4) The owner of record is responsible and liable for charges to the person who has removed, stored, or otherwise disposed of property impounded pursuant to this section; or the superintendent may assess the owner reasonable fees for the impoundment and storage of property impounded pursuant to this section.",
+      "(c) Disposition of property. (1) Unattended property impounded pursuant to this section shall be deemed to be abandoned unless claimed by the owner or an authorized representative thereof within 60 days. The 60-day period shall begin when the rightful owner of the property has been notified, if the owner can be identified, or from the time the property was placed in the superintendent's custody, if the owner cannot be identified.",
+      "(2) Unclaimed, found property shall be stored for a minimum period of 60 days and, unless claimed by the owner or an authorized representative thereof, may be claimed by the finder, provided that the finder is not an employee of the National Park Service. Found property not claimed by the owner or an authorized representative or the finder shall be deemed abandoned.",
+      "(3) Abandoned property shall be disposed of in accordance with title 41 Code of Federal Regulations.",
+      "(4) Property, including real property, located within a park area and owned by a deceased person, shall be disposed of in accordance with the laws of the State within whose exterior boundaries the property is located.",
+      "(d) The regulations contained in paragraphs (a)(2), (b) and (c) of this section apply, regardless of land ownership, on all lands and waters within a park area that are under the legislative jurisdiction of the United States."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.23",
+     "heading": "Recreation fees",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.23",
+     "paragraphs": [
+      "(a) Recreation fees shall be established as provided for in part 71 of this chapter.",
+      "(b) Entering designated entrance fee areas or using specialized sites, facilities, equipment or services, or participating in group activities, recreation events, or other specialized recreation uses for which recreation fees have been established without paying the required fees and possessing the applicable permits is prohibited. Violation of the terms and conditions of a permit issued in accordance with part 71 is prohibited and may result in the suspension or revocation of the permit.",
+      "(c) The superintendent may, when in the public interest, prescribe periods during which the collection of recreation fees shall be suspended."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.30",
+     "heading": "Misappropriation of property and services",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.30",
+     "paragraphs": [
+      "(a) The following are prohibited:",
+      "(1) Obtaining or exercising unlawful possession over the property of another with the purpose to deprive the owner of the property.",
+      "(2) Obtaining property or services offered for sale or compensation without making payment or offering to pay.",
+      "(3) Obtaining property or services offered for sale or compensation by means of deception or a statement of past, present or future fact that is instrumental in causing the wrongful transfer of property or services, or using stolen, forged, expired revoked or fraudulently obtained credit cards or paying with negotiable paper on which payment is refused.",
+      "(4) Concealing unpurchased merchandise on or about the person without the knowledge or consent of the seller or paying less than purchase price by deception.",
+      "(5) Acquiring or possessing the property of another, with knowledge or reason to believe that the property is stolen.",
+      "(b) The regulations contained in this section apply, regardless of land ownership, on all lands and waters within a park area that are under the legislative jurisdiction of the United States."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.31",
+     "heading": "Trespassing, tampering and vandalism",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.31",
+     "paragraphs": [
+      "(a) The following are prohibited:",
+      "(1) Trespassing. Trespassing, entering or remaining in or upon property or real property not open to the public, except with the express invitation or consent of the person having lawful control of the property or real property.",
+      "(2) Tampering. Tampering or attempting to tamper with property or real property, or moving, manipulating or setting in motion any of the parts thereof, except when such property is under one's lawful control or possession.",
+      "(3) Vandalism. Destroying, injuring, defacing, or damaging property or real property.",
+      "(4) Harassment. Intentional or reckless harassment of park visitors with physical contact.",
+      "(5) Obstruction. Intentional or reckless obstruction of any sidewalk, trail, highway, building entranceway, railroad track, or public utility right-of-way, or other public passage, whether alone or with others. The mere gathering of persons to hear a speaker communicate, or simply being a member of such a gathering, does not constitute obstruction. An official may make a reasonable request or order that one or more persons move in order to prevent obstruction of a public passage, and refusal of such an order constitutes obstruction.",
+      "(b) The regulations contained in this section apply, regardless of land ownership, on all lands and waters within a park area that are under the legislative jurisdiction of the United States."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.32",
+     "heading": "Interfering with agency functions",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.32",
+     "paragraphs": [
+      "(a) The following are prohibited:",
+      "(1) Interference. Threatening, resisting, intimidating, or intentionally interfering with a government employee or agent engaged in an official duty, or on account of the performance of an official duty.",
+      "(2) Lawful order. Violating the lawful order of a government employee or agent authorized to maintain order and control public access and movement during fire fighting operations, search and rescue operations, wildlife management operations involving animals that pose a threat to public safety, law enforcement actions, and emergency operations that involve a threat to public safety or park resources, or other activities where the control of public movement and activities is necessary to maintain order and public safety.",
+      "(3) False information. Knowingly giving a false or fictitious report or other false information: (i) To an authorized person investigating an accident or violation of law or regulation or; (ii) on an application for a permit.",
+      "(4) False Report. Knowingly giving a false report for the purpose of misleading a government employee or agent in the conduct of official duties, or making a false report that causes a response by the United States to a fictitious event.",
+      "(b) The regulations contained in this section apply, regardless of land ownership, on all lands and waters within a park area that are under the legislative jurisdiction of the United States."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.33",
+     "heading": "Report of injury or damage",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.33",
+     "paragraphs": [
+      "(a) A person involved in an incident resulting in personal injury or property damage exceeding $300, other than an accident reportable under §§ 3.4 or 4.4 of this chapter, shall report the incident to the superintendent as soon as possible. This notification does not satisfy reporting requirements imposed by applicable State law.",
+      "(b) Failure to report an incident in accordance with paragraph (a) of this section is prohibited."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.34",
+     "heading": "Disorderly conduct",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.34",
+     "paragraphs": [
+      "(a) A person commits disorderly conduct when, with intent to cause public alarm, nuisance, jeopardy or violence, or knowingly or recklessly creating a risk thereof, such person commits any of the following prohibited acts:",
+      "(1) Engages in fighting or threatening, or in violent behavior.",
+      "(2) Uses language, an utterance, or gesture, or engages in a display or act that is obscene, physically threatening or menacing, or done in a manner that is likely to inflict injury or incite an immediate breach of the peace.",
+      "(3) Makes noise that is unreasonable, considering the nature and purpose of the actor's conduct, location, time of day or night, and other factors that would govern the conduct of a reasonably prudent person under the circumstances.",
+      "(4) Creates or maintains a hazardous or physically offensive condition.",
+      "(b) The regulations contained in this section apply, regardless of land ownership, on all lands and waters within a park area that are under the legislative jurisdiction of the United States."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.35",
+     "heading": "Alcoholic beverages and controlled substances",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.35",
+     "paragraphs": [
+      "(a) Alcoholic beverages. (1) The use and possession of alcoholic beverages within park areas is allowed in accordance with the provisions of this section.",
+      "(2) The following are prohibited:",
+      "(i) The sale or gift of an alcoholic beverage to a person under 21 years of age, except where allowed by State law. In a State where a lower minimum age is established, that age limit will apply for purposes of this subparagraph.",
+      "(ii) The possession of an alcoholic beverage by a person under 21 years of age, except where allowed by State law. In a State where a lower minimum age is established, that age will apply for purposes of this subparagraph.",
+      "(3)(i) The superintendent may close all or a portion of a public use area or public facility within a park area to the consumption of alcoholic beverages and/or to the possession of a bottle, can or other receptacle containing an alcoholic beverage that is open, or that has been opened, or whose seal is broken or the contents of which have been partially removed. Provided however, that such a closure may only be implemented following a determination made by the superintendent that:",
+      "(A) The consumption of an alcoholic beverage or the possession of an open container of an alcoholic beverage would be inappropriate considering other uses of the location and the purpose for which it is maintained or established; or",
+      "(B) Incidents of aberrant behavior related to the consumption of alcoholic beverages are of such magnitude that the diligent application of the authorities in this section and §§ 1.5 and 2.34 of this chapter, over a reasonable time period, does not alleviate the problem.",
+      "(ii) A closure imposed by the superintendent does not apply to an open container of an alcoholic beverage that is stored in compliance with the provisions of § 4.14 of this chapter.",
+      "(iii) Violating a closure imposed pursuant to this section is prohibited.",
+      "(b) Controlled substances. The following are prohibited:",
+      "(1) The delivery of a controlled substance, except when distribution is made by a practitioner in accordance with applicable law. For the purposes of this paragraph, delivery means the actual, attempted or constructive transfer of a controlled substance whether or not there exists an agency relationship.",
+      "(2) The possession of a controlled substance, unless such substance was obtained by the possessor directly, or pursuant to a valid prescription or order, from a practitioner acting in the course of professional practice or otherwise allowed by Federal or State law.",
+      "(c) Presence in a park area when under the influence of alcohol or a controlled substance to a degree that may endanger oneself or another person, or damage property or park resources, is prohibited."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.36",
+     "heading": "Gambling",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.36",
+     "paragraphs": [
+      "(a) Gambling in any form, or the operation of gambling devices, is prohibited.",
+      "(b) This regulation applies, regardless of land ownership, on all lands and waters within a park area that are under the legislative jurisdiction of the United States."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.37",
+     "heading": "Noncommercial soliciting",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.37",
+     "paragraphs": [
+      "Soliciting or demanding gifts, money, goods or services is prohibited, except pursuant to the terms and conditions of a permit that has been issued under § 2.50, § 2.51 or § 2.52."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.38",
+     "heading": "Explosives",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.38",
+     "paragraphs": [
+      "(a) Using, possessing, storing, or transporting explosives, blasting agents or explosive materials is prohibited, except pursuant to the terms and conditions of a permit. When permitted, the use, possession, storage and transportation shall be in accordance with applicable Federal and State laws.",
+      "(b) Using or possessing fireworks and firecrackers is prohibited, except pursuant to the terms and conditions of a permit or in designated areas under such conditions as the superintendent may establish, and in accordance with applicable State law.",
+      "(c) Violation of the conditions established by the superintendent or of the terms and conditions of a permit issued in accordance with this section is prohibited and may result in the suspension or revocation of the permit."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.50",
+     "heading": "Special events",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.50",
+     "paragraphs": [
+      "(a) Sports events, pageants, regattas, public spectator attractions, entertainments, ceremonies, and similar events are allowed: Provided, however, There is a meaningful association between the park area and the events, and the observance contributes to visitor understanding of the significance of the park area, and a permit therefor has been issued by the superintendent. A permit shall be denied if such activities would:",
+      "(1) Cause injury or damage to park resources; or",
+      "(2) Be contrary to the purposes for which the natural, historic, development and special use zones were established; or unreasonably impair the atmosphere of peace and tranquility maintained in wilderness, natural, historic, or commemorative zones.",
+      "(3) Unreasonably interfere with interpretive, visitor service, or other program activities, or with the administrative activities of the National Park Service; or",
+      "(4) Substantially impair the operation of public use facilities or services of National Park Service concessioners or contractors; or",
+      "(5) Present a clear and present danger to the public health and safety; or",
+      "(6) Result in significant conflict with other existing uses.",
+      "(b) An application for such a permit shall set forth the name of the applicant, the date, time, duration, nature and place of the proposed event, an estimate of the number of persons expected to attend, a statement of equipment and facilities to be used, and any other information required by the superintendent. The application shall be submitted so as to reach the superintendent at least 72 hours in advance of the proposed event.",
+      "(c) As a condition of permit issuance, the superintendent may require:",
+      "(1) The filing of a bond payable to the Director, in an amount adequate to cover costs such as restoration, rehabilitation, and cleanup of the area used, and other costs resulting from the special event. In lieu of a bond, a permittee may elect to deposit cash equal to the amount of the required bond.",
+      "(2) In addition to the requirements of paragraph (c)(1) of this section, the acquisition of liability insurance in which the United States is named as co-insured in an amount sufficient to protect the United States.",
+      "(d) The permit may contain such conditions as are reasonably consistent with protection and use of the park area for the purposes for which it is established. It may also contain reasonable limitations on the equipment used and the time and area within which the event is allowed.",
+      "(e) Violation of the terms and conditions of a permit issued in accordance with this section is prohibited and may result in the suspension or revocation of the permit."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.51",
+     "heading": "Demonstrations and designated available park areas",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.51",
+     "paragraphs": [
+      "(a) Demonstrations. The term “demonstrations” includes demonstrations, picketing, speechmaking, marching, holding vigils or religious services, and all other like forms of conduct that involve the communication or expression of views or grievances, engaged in by one or more persons, the conduct of which is reasonably likely to attract a crowd or onlookers. This term does not include casual park use by visitors or tourists that is not reasonably likely to attract a crowd or onlookers.",
+      "(b) Permits and the small group permit exception. Demonstrations are allowed within park areas designated as available under paragraph (c)(2) of this section, when the superintendent has issued a permit for the activity, except that:",
+      "(1) Demonstrations involving 25 persons or fewer may be held without a permit within designated park areas, provided that:",
+      "(i) None of the reasons for denying a permit that are set out in paragraph (f) of this section are present;",
+      "(ii) The group is not merely an extension of another group already availing itself of the small group permit exception under this provision;",
+      "(iii) They will not unreasonably interfere with other permitted demonstrations and special events, or park program activities; and",
+      "(iv) Hand-carried signs may be used, but stages, platforms, or structures may not be used.",
+      "(2) While it is not mandatory, the organizer is requested to provide reasonable notice of the proposed event to the park superintendent, including whether there is any reason to believe that there may be an attempt to disrupt, protest, or prevent the activity.",
+      "(3) The 25-person maximum for the small group permit exception may be reduced for a designated available area, but only if:",
+      "(i) A written determination that a 25-person group cannot be reasonably physically accommodated within that area is approved by the regional director; and",
+      "(ii) The written determination is made available at the office of the superintendent and by public notice under § 1.7 of this chapter.",
+      "(4) In the event that two or more groups taking advantage of the small group permit exception seek to use the same designated available area at the same time, and the area cannot reasonably accommodate multiple occupancy, the superintendent will, whenever possible, direct the later-arriving group to relocate to another nearby designated available area.",
+      "(c) Designated available park areas. (1) Locations may be designated as available for demonstrations under this section, and for the sale or distribution of printed matter and the free distribution of other message-bearing items under § 2.52, only if these activities would not:",
+      "(i) Cause injury or damage to park resources;",
+      "(ii) Unreasonably impair the atmosphere of peace and tranquility maintained in wilderness, natural, historic, or commemorative zones;",
+      "(iii) Unreasonably interfere with interpretive, visitor service, or other program activities, or with the administrative activities of the National Park Service;",
+      "(iv) Substantially impair the operation of public use facilities or services of National Park Service concessioners, holders of commercial use authorizations, or contractors;",
+      "(v) Present a clear and present danger to the public health and safety; or",
+      "(vi) Be incompatible with the nature and traditional use of the particular park area involved.",
+      "(2) The superintendent must designate on a map, which must be available in the office of the superintendent and by public notice under § 1.7 of this chapter, the locations designated as available for demonstrations, the sale or distribution of printed matter, and the free distribution of other message bearing items.",
+      "(d) Application for permit. A permit application must provide:",
+      "(1) The name of the applicant or the name of the organization (if any);",
+      "(2) The date, time, duration, nature, and place of the proposed event;",
+      "(3) An estimate of the number of persons expected to attend;",
+      "(4) A statement of equipment and facilities to be used;",
+      "(5) Whether there is any reason to believe that there will be an attempt to disrupt, protest, or prevent the event; and",
+      "(6) Any other information required by the permit application form.",
+      "(e) The superintendent must not accept an application more than one year before the proposed event (including time required for set-up); applications received more than a year in advance will be returned to the applicant.",
+      "(f) Processing the application. The superintendent must issue a permit or a written denial within ten days of receiving a complete and fully executed application. A permit will be approved unless:",
+      "(1) The superintendent has granted or will grant a prior application for a permit for the same time and place, and the activities authorized by that permit do not reasonably allow multiple occupancy of that particular area;",
+      "(2) It reasonably appears that the event will present a clear and present danger to public health or safety;",
+      "(3) The event is of such nature or duration that it cannot reasonably be accommodated in the particular location applied for, considering such things as damage to park resources or facilities, impairment of a protected area's atmosphere of peace and tranquility, interference with program activities, or impairment of public use facilities;",
+      "(4) The location applied for has not been designated as available under paragraph (c)(2) of this section;",
+      "(5) The application was submitted more than one year before the proposed event (including set-up); or",
+      "(6) The activity would constitute a violation of an applicable law or regulation.",
+      "(g) Written denial of permit. If a permit is denied, the superintendent will inform the applicant in writing of the denial and the reasons for it.",
+      "(h) Permit conditions. The permit may contain conditions reasonably consistent with the requirements of public health and safety, protection of park resources, and the use of the park area for the purposes for which it was established. It may also contain reasonable limitations on the equipment used and the time and area within which the event is allowed.",
+      "(i) Permit duration. (1) Permits may be issued for a maximum of 14 consecutive days.",
+      "(2) A permit may be extended for up to 14 days, but a new application must be submitted for each extension requested.",
+      "(3) The extension may be denied if another applicant has requested use of the same location and the location cannot reasonably accommodate multiple occupancy.",
+      "(j) Violation prohibited. Violation of these regulations or the terms of the permit is prohibited.",
+      "(k) Permit revocation, termination of small group exception. (1) The superintendent may revoke a permit for any violation of its terms and conditions.",
+      "(2) The superintendent may revoke a permit, or order a small group permit exception activity to cease, when any of the conditions listed in paragraph (f) of this section exist.",
+      "(3) The superintendent will make the revocation or order to cease in writing, with the reasons clearly set forth. In emergency circumstances the superintendent will make an immediate verbal revocation or order to cease, followed by written confirmation within 72 hours."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.52",
+     "heading": "Sale of printed matter and the distribution of printed matter and other message-bearing items",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.52",
+     "paragraphs": [
+      "(a) Printed matter and other message-bearing items. The term “printed matter” means message-bearing textual printed material such as books, pamphlets, magazines, and leaflets, provided that it is not solely commercial advertising. The term “other message-bearing items” means a message-bearing item that is not “printed matter” and is not solely commercial advertising. Other message-bearing items include, but are not limited to: Readable electronic media such as CDs, DVDs, and flash drives; clothing and accessories such as hats and key chains; buttons; pins; and bumper stickers.",
+      "(b) Permits and the small group permit exception. The sale or distribution of printed matter, and the free distribution of other message-bearing items without asking for or demanding payment or donation, is allowed within park areas if it occurs in an area designated as available under § 2.51(c)(2) and when the superintendent has issued a permit for the activity, except that:",
+      "(1) Sale or distribution activity by 25 persons or fewer may be conducted without a permit within designated park areas, provided that:",
+      "(i) None of the reasons for denying a permit that are set out in paragraph (e) of this section are present;",
+      "(ii) The group is not merely an extension of another group already availing itself of the small group permit exception under this provision;",
+      "(iii) The sale or distribution will not unreasonably interfere with other permitted demonstrations and special events, or program activities; and",
+      "(iv) Hand-carried signs may be used, but stages, platforms, or structures may not be used.",
+      "(2) While it is not mandatory, the organizer is requested to provide reasonable notice of the proposed event to the park superintendent, including whether there is any reason to believe that there may be an attempt to disrupt, protest, or prevent the activity.",
+      "(3) The 25-person maximum for the small group permit exception may be reduced for a designated available area, but only if:",
+      "(i) A written determination that a 25-person group cannot be reasonably physically accommodated within that area is approved by the regional director; and",
+      "(ii) The written determination is made available at the office of the superintendent and by public notice under § 1.7 of this chapter.",
+      "(4) In the event that two or more groups taking advantage of the small group permit exception seek to use the same designated available area at the same time, and the area cannot reasonably accommodate multiple occupancy, the superintendent will, whenever possible, direct the later arriving group to relocate to another nearby designated available area.",
+      "(c) Application for permit. An application must provide:",
+      "(1) The name of the applicant or the name of the organization (if any);",
+      "(2) The date, time, duration, nature, and place of the proposed event;",
+      "(3) An estimate of the number of persons expected to attend;",
+      "(4) A statement of equipment and facilities to be used;",
+      "(5) Whether there is any reason to believe that there will be an attempt to disrupt, protest, or prevent the event; and",
+      "(6) Any other information required by the permit application form.",
+      "(d) The superintendent must not accept an application more than one year before the proposed event (including time required for set-up); applications received more than a year in advance will be returned to the applicant.",
+      "(e) Processing the application. The superintendent must issue a permit or a written denial within ten days of receiving a complete and fully executed application. A permit will be approved unless:",
+      "(1) The superintendent has granted or will grant a prior application for a permit for the same time and place, and the activities authorized by that permit do not reasonably allow multiple occupancy of the particular area;",
+      "(2) It reasonably appears that the sale or distribution will present a clear and present danger to the public health and safety;",
+      "(3) The number of persons engaged in the sale or distribution exceeds the number that can reasonably be accommodated in the particular location applied for, considering such things as damage to park resources or facilities, impairment of a protected area's atmosphere of peace and tranquility, interference with program activities, or impairment of public use facilities;",
+      "(4) The location applied for has not been designated as available under § 2.51(c)(2);",
+      "(5) The application was submitted more than one year before the proposed event (including set-up); or",
+      "(6) The activity would constitute a violation of an applicable law or regulation.",
+      "(f) Written denial of permit. If a permit is denied, the superintendent will inform the applicant in writing of the denial and the reasons for it.",
+      "(g) Permit conditions. The permit may contain conditions reasonably consistent with the requirements of public health and safety, protection of park resources, and the use of the park area for the purposes for which it was established.",
+      "(h) Permit duration. (1) Permits may be issued for a maximum of 14 consecutive days.",
+      "(2) A permit may be extended for up to 14 days, but a new application must be submitted for each extension requested.",
+      "(3) The extension may be denied if another applicant has requested use of the same location and the location cannot reasonably accommodate multiple occupancy.",
+      "(i) Misrepresentation. Persons engaged in the sale or distribution of printed matter or the free distribution of other message-bearing items under this section are prohibited from misrepresenting the purposes or affiliations of those engaged in the sale or distribution, and misrepresenting whether the printed matter or other message-bearing items are available without cost or donation.",
+      "(j) Violation prohibited. Violation of these regulations or the terms of the permit is prohibited.",
+      "(k) Permit revocation, termination of small group exception. (1) The superintendent may revoke a permit for any violation of its terms and conditions.",
+      "(2) The superintendent may revoke a permit, or order a small group permit exception activity to cease, when any of the conditions listed in paragraph (e) of this section exist.",
+      "(3) The superintendent will make the revocation or order to cease in writing, with the reasons clearly set forth. In emergency circumstances the superintendent will make an immediate verbal revocation or order to cease, followed by written confirmation within 72 hours."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.60",
+     "heading": "Livestock use and agriculture",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.60",
+     "paragraphs": [
+      "(a) The running-at-large, herding, driving across, allowing on, pasturing or grazing of livestock of any kind in a park area or the use of a park area for agricultural purposes is prohibited, except:",
+      "(1) As specifically authorized by Federal statutory law; or",
+      "(2) As required under a reservation of use rights arising from acquisition of a tract of land; or",
+      "(3) As designated, when conducted as a necessary and integral part of a recreational activity or required in order to maintain a historic scene.",
+      "(b) Activities authorized pursuant to any of the exceptions provided for in paragraph (a) of this section shall be allowed only pursuant to the terms and conditions of a license, permit or lease. Violation of the terms and conditions of a license, permit or lease issued in accordance with this paragraph is prohibited and may result in the suspension or revocation of the license, permit, or lease.",
+      "(c) Impounding of livestock. (1) Livestock trespassing in a park area may be impounded by the superintendent and, if not claimed by the owner within the periods specified in this paragraph, shall be disposed of in accordance with applicable Federal and State law.",
+      "(2) In the absence of applicable Federal or State law, the livestock shall be disposed of in the following manner:",
+      "(i) If the owner is known, prompt written notice of impoundment will be served, and in the event of the owner's failure to remove the impounded livestock within five (5) days from delivery of such notice, it will be disposed of in accordance with this paragraph.",
+      "(ii) If the owner is unknown, disposal of the livestock shall not be made until at least fifteen (15) days have elapsed from the date that a notice of impoundment is originally published in a newspaper of general circulation in the county in which the trespass occurs or, if no such newspaper exists, notification is provided by other appropriate means.",
+      "(iii) The owner may redeem the livestock by submitting proof of ownership and paying all expenses of the United States for capturing, advertising, pasturing, feeding, impounding, and the amount of damage to public property injured or destroyed as a result of the trespass.",
+      "(iv) In determining the claim of the government in a livestock trespass, the value of forage consumed shall be computed at the commercial rates prevailing in the locality for the class of livestock found in trespass. The claim shall include the pro rata salary of employees for the time spent and the expenses incurred as a result of the investigation, reporting, and settlement or prosecution of the claim.",
+      "(v) If livestock impounded under this paragraph is offered at public sale and no bid is received, or if the highest bid received is less than the amount of the claim of the United States or of the officer's appraised value of the livestock, whichever is the lesser amount, such livestock, may be sold at private sale for the highest amount obtainable, condemned and destroyed, or converted to the use of the United States."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.61",
+     "heading": "Residing on Federal lands",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.61",
+     "paragraphs": [
+      "(a) Residing in park areas, other than on privately owned lands, except pursuant to the terms and conditions of a permit, lease or contract, is prohibited.",
+      "(b) Violation of the terms and conditions of a permit issued in accordance with this section is prohibited and may result in the suspension or revocation of the permit."
+     ]
+    },
+    {
+     "citation": "36 CFR 2.62",
+     "heading": "Memorialization",
+     "url": "https://www.ecfr.gov/current/title-36/section-2.62",
+     "paragraphs": [
+      "(a) The installation of a monument, memorial, tablet, structure, or other commemorative installation in a park area without the authorization of the Director is prohibited.",
+      "(b) The scattering of human ashes from cremation is prohibited, except pursuant to the terms and conditions of a permit, or in designated areas according to conditions which may be established by the superintendent.",
+      "(c) Failure to abide by area designations and established conditions is prohibited.",
+      "(d) Violation of the terms and conditions of a permit issued in accordance with this section is prohibited and may result in the suspension or revocation of the permit."
+     ]
+    }
+   ]
+  }
+ ]
+}
